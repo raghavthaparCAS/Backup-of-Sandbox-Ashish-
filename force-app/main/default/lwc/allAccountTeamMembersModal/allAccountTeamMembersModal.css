@@ -1,0 +1,22 @@
+:host {
+    --slds-c-accordion-heading-font-weight: bold;
+}
+
+.user-grid{
+    gap: 48px;
+}
+.user{
+    gap: 8px;
+}
+
+.user-details-container{
+    gap: 10px;
+}
+
+.user-name{
+    font-size: 15px;
+}
+
+.slds-accordion__summary-heading{
+    
+}

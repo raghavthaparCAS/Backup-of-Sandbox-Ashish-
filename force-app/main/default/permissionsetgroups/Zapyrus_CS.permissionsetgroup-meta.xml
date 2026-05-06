@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>This is only for ZP CS</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Zapyrus CS</label>
+    <permissionSets>Apex_Access</permissionSets>
+    <permissionSets>Baseline_Access</permissionSets>
+    <permissionSets>ZP_Brand_Permissions</permissionSets>
+    <permissionSets>Zapyrus_CS_Brand_Permissions</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Win_Loss__c</fullName>
+    <description>Tracking Competitor Win_Loss</description>
+    <inlineHelpText>Use picklist to identify win  or loss and if against competitor (i.e database/subscription providers)</inlineHelpText>
+    <label>Win_Loss</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Win - Competitor</fullName>
+                <default>false</default>
+                <label>Win - Competitor</label>
+            </value>
+            <value>
+                <fullName>Loss - Competitor</fullName>
+                <default>false</default>
+                <label>Loss - Competitor</label>
+            </value>
+            <value>
+                <fullName>Win - No Competitor</fullName>
+                <default>false</default>
+                <label>Win - No Competitor</label>
+            </value>
+            <value>
+                <fullName>Loss - No Competitor</fullName>
+                <default>false</default>
+                <label>Loss - No Competitor</label>
+            </value>
+            <value>
+                <fullName>Open</fullName>
+                <default>false</default>
+                <label>Open</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>5</visibleLines>
+</CustomField>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reason_for_Loss__c</fullName>
+    <description>Main reason your believed the prospect didn&apos;t want to buy</description>
+    <inlineHelpText>Poor Qualification: should not be in our TAM
+Price: insufficient Budget, Too Costly (if possible add in the notes when they would be receiving new budget)
+Competition: lost to a competitor product (if possible indicate which competitor and contract end date in notes)
+Need: No capacity for net new logos
+Timing: Busy with other priorities (add date to re-engage in the notes)
+Product: perceived product limitations
+Unclear: unresponsive or vague response from prospect</inlineHelpText>
+    <label>Reason for Loss</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Reason_for_Loss</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BB_Current_Number_of_Active_Clients__c</fullName>
+    <description>Number of clients currently being served.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Number of clients currently being served.</inlineHelpText>
+    <label>Current Number of Active Clients</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

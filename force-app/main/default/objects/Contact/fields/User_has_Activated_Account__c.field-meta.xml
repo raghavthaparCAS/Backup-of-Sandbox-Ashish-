@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>User_has_Activated_Account__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Checkmark indicates that user has signed in to Zymewire at least once to Activate their account. User now exists in Intercom, Admin, Mixpanel, etc.</inlineHelpText>
+    <label>User has Activated Account</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

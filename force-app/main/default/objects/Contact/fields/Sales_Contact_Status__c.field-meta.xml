@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sales_Contact_Status__c</fullName>
+    <description>The status that the sales contact is currently in.</description>
+    <inlineHelpText>The status that the sales contact is currently in.</inlineHelpText>
+    <label>Sales Contact Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Outreach made</fullName>
+                <default>false</default>
+                <label>Outreach made</label>
+            </value>
+            <value>
+                <fullName>Active conversation</fullName>
+                <default>false</default>
+                <label>Active conversation</label>
+            </value>
+            <value>
+                <fullName>Converted to client</fullName>
+                <default>false</default>
+                <label>Converted to client</label>
+            </value>
+            <value>
+                <fullName>Note the right time</fullName>
+                <default>false</default>
+                <label>Note the right time</label>
+            </value>
+            <value>
+                <fullName>Disqualified</fullName>
+                <default>false</default>
+                <label>Disqualified</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

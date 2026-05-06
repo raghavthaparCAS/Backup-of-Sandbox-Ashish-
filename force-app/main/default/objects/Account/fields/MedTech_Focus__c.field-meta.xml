@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MedTech_Focus__c</fullName>
+    <description>Only sells to MedTech = 3
+Sells to MedTech &amp; life sciences only = 2
+Sells to MedTech &amp; other industries = 1</description>
+    <inlineHelpText>Only sells to MedTech = 3
+Sells to MedTech &amp; life sciences only = 2
+Sells to MedTech &amp; other industries = 1</inlineHelpText>
+    <label>MedTech Focus</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Only sells to MedTech</fullName>
+                <default>false</default>
+                <label>Only sells to MedTech</label>
+            </value>
+            <value>
+                <fullName>Sells to MedTech &amp; life sciences only</fullName>
+                <default>false</default>
+                <label>Sells to MedTech &amp; life sciences only</label>
+            </value>
+            <value>
+                <fullName>Sells to MedTech &amp; other industries</fullName>
+                <default>false</default>
+                <label>Sells to MedTech &amp; other industries</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

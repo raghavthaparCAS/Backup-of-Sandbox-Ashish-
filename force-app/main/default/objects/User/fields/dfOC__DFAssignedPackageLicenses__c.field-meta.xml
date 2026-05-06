@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>dfOC__DFAssignedPackageLicenses__c</fullName>
+    <deprecated>false</deprecated>
+    <description>List of DemandFarm package licenses assigned to the User.Limitation in UserPackageLicense</description>
+    <inlineHelpText>List of DemandFarm package licenses assigned to the User. Used to detect whether current user have OC, APE licenses.</inlineHelpText>
+    <label>Assigned Package Licenses</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>dfOC</fullName>
+                <default>false</default>
+                <label>Org Chart</label>
+            </value>
+            <value>
+                <fullName>dFarm</fullName>
+                <default>false</default>
+                <label>Account Planner Enterprise</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>3</visibleLines>
+</CustomField>

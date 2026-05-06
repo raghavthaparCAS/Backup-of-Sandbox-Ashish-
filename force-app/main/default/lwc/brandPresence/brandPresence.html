@@ -1,0 +1,57 @@
+<template>
+    <lightning-card title="Lumerate Brand Presence" icon-name="standard:dataset">
+        <div class="slds-p-horizontal_small">
+            <template lwc:if={hasOtherBrandOwners}>
+                <lightning-record-view-form record-id={recordId} object-api-name="Account">
+                    <div class="slds-grid slds-wrap">
+                        <template lwc:if={showBB}>
+                            <div class="slds-form-element slds-form-element_stacked slds-m-around_none slds-size_1-of-2">
+                                <span class="slds-form-element__label">BioBackers Account Owner</span>
+                                <div class="slds-form-element__control">
+                                    <lightning-output-field field-name="BB_Account_Owner__c" variant="label-hidden"></lightning-output-field>
+                                </div>
+                            </div>
+                        </template>
+                        <template lwc:if={showLB}>
+                            <div class="slds-form-element slds-form-element_stacked slds-m-around_none slds-size_1-of-2">
+                                <span class="slds-form-element__label">Labza Account Owner</span>
+                                <div class="slds-form-element__control">
+                                    <lightning-output-field field-name="LB_Account_Owner__c" variant="label-hidden"></lightning-output-field>
+                                </div>
+                            </div>
+                        </template>
+                        <template lwc:if={showZP}>
+                            <div class="slds-form-element slds-form-element_stacked slds-m-around_none slds-size_1-of-2">
+                                <span class="slds-form-element__label">Zapyrus Account Owner</span>
+                                <div class="slds-form-element__control">
+                                    <lightning-output-field field-name="ZP_Account_Owner__c" variant="label-hidden"></lightning-output-field>
+                                </div>
+                            </div>
+                        </template>
+                        <template lwc:if={showZW}>
+                            <div class="slds-form-element slds-form-element_stacked slds-m-around_none slds-size_1-of-2">
+                                <span class="slds-form-element__label">Zymewire Account Owner</span>
+                                <div class="slds-form-element__control">
+                                    <lightning-output-field field-name="ZW_Account_Owner__c" variant="label-hidden"></lightning-output-field>
+                                </div>
+                            </div>
+                        </template>
+                        <template lwc:if={showZB}>
+                            <div class="slds-form-element slds-form-element_stacked slds-m-around_none slds-size_1-of-2">
+                                <span class="slds-form-element__label">Zebricks Account Owner</span>
+                                <div class="slds-form-element__control">
+                                    <lightning-output-field field-name="ZB_Account_Owner__c" variant="label-hidden"></lightning-output-field>
+                                </div>
+                            </div>
+                        </template>
+                    </div>
+                </lightning-record-view-form>
+            </template>
+            <template lwc:else>
+                <div class="slds-text-align_center slds-p-vertical_medium slds-text-color_weak slds-text-body_regular">
+                    This account is currently not being used by any other brand
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

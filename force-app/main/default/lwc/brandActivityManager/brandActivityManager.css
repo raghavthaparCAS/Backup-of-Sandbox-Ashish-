@@ -1,0 +1,100 @@
+/* ── Card overrides ── */
+:host {
+    color-scheme: light;
+}
+
+/* ── Header ── */
+.header-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.header-icon {
+    flex-shrink: 0;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.action-btn {
+    margin-right: 2px;
+}
+
+/* ── Brand Filter Bar ── */
+.brand-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 10px 16px 20px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.brand-pill {
+    padding: 5px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #706e6b;
+    background: #f3f2f2;
+    border: 1px solid #dddbda;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+}
+
+.brand-pill:hover {
+    background: #eaf5fe;
+    border-color: #0176d3;
+    color: #0176d3;
+}
+
+.brand-pill-active {
+    background: #0176d3;
+    border-color: #0176d3;
+    color: #ffffff;
+}
+
+.brand-pill-active:hover {
+    background: #014486;
+    border-color: #014486;
+    color: #ffffff;
+}
+
+/* ── Spinner ── */
+.spinner-container {
+    position: relative;
+    min-height: 80px;
+}
+
+/* ── Global Empty State ── */
+.global-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 20px;
+    text-align: center;
+}
+
+.global-empty-icon {
+    --sds-c-icon-color-foreground-default: #b0adab;
+    margin-bottom: 12px;
+}
+
+.global-empty-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #3e3e3c;
+    margin: 0 0 4px;
+}
+
+.global-empty-subtitle {
+    font-size: 12px;
+    color: #706e6b;
+    margin: 0;
+}

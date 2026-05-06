@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Brand_Required_For_Active_Users</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    IsActive = TRUE,
+    ISBLANK(TEXT(Brand__c))
+)</errorConditionFormula>
+    <errorDisplayField>Brand__c</errorDisplayField>
+    <errorMessage>The user cannot be created without a brand</errorMessage>
+</ValidationRule>

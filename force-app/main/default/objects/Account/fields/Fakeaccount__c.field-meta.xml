@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fakeaccount__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is used to split out our fake accounts that we use in ZW demos.</description>
+    <inlineHelpText>Check off the box if you don&apos;t want this account to show up around our own team&apos;s use of Salesforce.  It will still show up in the Zymewire integration during customer demos.</inlineHelpText>
+    <label>Fake Account for Demo?</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Prospect</fullName>
+        <default>false</default>
+        <label>Prospect</label>
+    </customValue>
+    <customValue>
+        <fullName>Active Member</fullName>
+        <default>false</default>
+        <label>Active Member</label>
+    </customValue>
+    <customValue>
+        <fullName>Customer</fullName>
+        <default>false</default>
+        <label>Customer</label>
+    </customValue>
+    <customValue>
+        <fullName>Dormant</fullName>
+        <default>false</default>
+        <label>Dormant</label>
+    </customValue>
+    <customValue>
+        <fullName>Partner</fullName>
+        <default>false</default>
+        <label>Partner</label>
+    </customValue>
+    <customValue>
+        <fullName>Former Member</fullName>
+        <default>false</default>
+        <label>Former Member</label>
+    </customValue>
+    <customValue>
+        <fullName>Former Partner</fullName>
+        <default>false</default>
+        <label>Former Partner</label>
+    </customValue>
+    <customValue>
+        <fullName>Churned</fullName>
+        <default>false</default>
+        <label>Churned</label>
+    </customValue>
+    <customValue>
+        <fullName>Blacklisted</fullName>
+        <default>false</default>
+        <label>Blacklisted</label>
+    </customValue>
+    <customValue>
+        <fullName>Customer,</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Customer,</label>
+    </customValue>
+    <masterLabel>Account Status</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

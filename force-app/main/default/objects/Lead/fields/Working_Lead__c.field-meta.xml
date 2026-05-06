@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Working_Lead__c</fullName>
+    <description>Is this lead currently being contacted by the team</description>
+    <inlineHelpText>Is this lead currently being contacted by the team</inlineHelpText>
+    <label>Working Lead</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>-</fullName>
+                <default>true</default>
+                <label>-</label>
+            </value>
+            <value>
+                <fullName>Not Working</fullName>
+                <default>false</default>
+                <label>Not Working</label>
+            </value>
+            <value>
+                <fullName>Working</fullName>
+                <default>false</default>
+                <label>Working</label>
+            </value>
+            <value>
+                <fullName>Meeting Booked</fullName>
+                <default>false</default>
+                <label>Meeting Booked</label>
+            </value>
+            <value>
+                <fullName>Meeting Performed</fullName>
+                <default>false</default>
+                <label>Meeting Performed</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

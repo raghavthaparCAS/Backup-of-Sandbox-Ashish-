@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Division_Department__c</fullName>
+    <defaultValue>&quot;unspecified. Hint: Enter a team, dpt. or subsidiary name&quot;</defaultValue>
+    <inlineHelpText>Enter a division name or department name here to help group people within a larger corporate entity.  Enter &quot;unknown&quot; if you don&apos;t know where this person fits.</inlineHelpText>
+    <label>Division/Department/Team</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>TextArea</type>
+</CustomField>

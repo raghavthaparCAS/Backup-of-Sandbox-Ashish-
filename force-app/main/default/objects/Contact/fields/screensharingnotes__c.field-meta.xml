@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>screensharingnotes__c</fullName>
+    <description>This field lists any prior difficulties we&apos;ve had with technology, networks, or screensharing.  It can be referenced quickly before a call to help avoid issues during training calls.</description>
+    <inlineHelpText>Enter notes about screensharing abilities of this individual.  Have we had challenges in the past with join.me?  Networking issues?  Firewalls? Browser failures?</inlineHelpText>
+    <label>Screensharing / network challenges</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>TextArea</type>
+</CustomField>

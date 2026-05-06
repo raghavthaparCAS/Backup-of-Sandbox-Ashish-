@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>UBC_Contact_Clean_up_Individuals</fullName>
+    <columns>FULL_NAME</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>CONTACT.EMAIL</columns>
+    <columns>CONTACT.TITLE</columns>
+    <columns>Contact_Role__c</columns>
+    <columns>CONTACT.REPORTS_TO.NAME</columns>
+    <columns>dfOC__Status__c</columns>
+    <columns>User_Type__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ACCOUNT.NAME</field>
+        <operation>contains</operation>
+        <value>United BioSource</value>
+    </filters>
+    <label>UBC Contact Clean up - Individuals</label>
+</ListView>

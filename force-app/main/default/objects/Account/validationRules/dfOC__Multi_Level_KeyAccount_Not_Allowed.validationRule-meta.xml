@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>dfOC__Multi_Level_KeyAccount_Not_Allowed</fullName>
+    <active>false</active>
+    <description>This VR ensures that no multi level key account mapping is done on Account level.</description>
+    <errorConditionFormula>dfOC__KeyAccount__r.dfOC__KeyAccount__c &lt;&gt; null</errorConditionFormula>
+    <errorDisplayField>dfOC__KeyAccount__c</errorDisplayField>
+    <errorMessage>Selected value for KeyAccount is not valid. Please select different value.</errorMessage>
+</ValidationRule>

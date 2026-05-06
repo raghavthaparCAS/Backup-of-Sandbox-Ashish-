@@ -1,0 +1,109 @@
+/* ── Item row ── */
+.item-row {
+    cursor: default;
+    transition: background-color 0.15s ease;
+}
+
+.item-row:hover {
+    background-color: var(--slds-g-color-neutral-base-95, #f3f3f3);
+}
+
+.item-overdue {
+    border-left: 3px solid var(--slds-g-color-error-base-40, #c23934);
+}
+
+/* ── Actions area (date + menu button) ── */
+.item-actions {
+    gap: 4px;
+}
+
+/* Menu button: hidden until row is hovered */
+.item-menu-btn {
+    visibility: hidden;
+    transition: visibility 0s;
+}
+
+.item-row:hover .item-menu-btn {
+    visibility: visible;
+}
+
+/* ── Chevron button ── */
+.chevron-btn {
+    flex-shrink: 0;
+    padding: 0;
+    min-width: 20px;
+}
+
+.chevron-btn:focus,
+.chevron-btn:active {
+    box-shadow: none !important;
+    outline: none !important;
+    border-color: transparent;
+}
+
+.chevron-icon {
+    --sds-c-icon-color-foreground-default: var(--slds-g-color-neutral-base-50, #706e6b);
+}
+
+/* ── Subject link ── */
+.subject-link {
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* ── Flag Icon ── */
+.flag-icon {
+    --sds-c-icon-color-foreground-default: #c23934;
+}
+
+/* ── Brand badges ── */
+.brand-badge {
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 8px;
+}
+
+.brand-zapyrus {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.brand-zebricks {
+    background: #e3f2fd;
+    color: #1565c0;
+}
+
+.brand-biobackers {
+    background: #fce4ec;
+    color: #c62828;
+}
+
+.brand-labza {
+    background: #fff3e0;
+    color: #e65100;
+}
+
+.brand-lumerate {
+    background: #ede7f6;
+    color: #4527a0;
+}
+
+.brand-zymewire {
+    background: #e0f2f1;
+    color: #00695c;
+}
+
+/* ── Expanded detail box ── */
+.detail-box {
+    max-height: 280px;
+    overflow: hidden;
+    border-left: 3px solid var(--slds-g-color-brand-base-50, #0176d3);
+}
+
+.description-scroll {
+    max-height: 200px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}

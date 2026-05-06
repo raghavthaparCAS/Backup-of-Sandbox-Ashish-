@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Undefined</fullName>
+        <default>true</default>
+        <label>Undefined</label>
+    </customValue>
+    <customValue>
+        <fullName>GlobalData</fullName>
+        <default>false</default>
+        <label>GlobalData</label>
+    </customValue>
+    <customValue>
+        <fullName>PharmSource</fullName>
+        <default>false</default>
+        <label>PharmSource</label>
+    </customValue>
+    <customValue>
+        <fullName>Informa</fullName>
+        <default>false</default>
+        <label>Informa</label>
+    </customValue>
+    <customValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </customValue>
+    <customValue>
+        <fullName>None</fullName>
+        <default>false</default>
+        <label>None</label>
+    </customValue>
+    <description>Does Zymewire face any potential competitors with this particular account?</description>
+    <masterLabel>Competition</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

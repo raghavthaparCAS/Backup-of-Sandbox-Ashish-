@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Market_Segment__c</fullName>
+    <description>Which segment do the primary activities of this company fall into?</description>
+    <inlineHelpText>If a company is most focused on one area, pick that one. If there are multiple areas that are of equal focus, pick Multiple</inlineHelpText>
+    <label>Market Segment</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Market_Segment</valueSetName>
+    </valueSet>
+    <visibleLines>10</visibleLines>
+</CustomField>

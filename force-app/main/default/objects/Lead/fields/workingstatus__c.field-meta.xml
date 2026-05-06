@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>workingstatus__c</fullName>
+    <description>This field should indicate what kind of response we&apos;ve been getting from the company or team associated with this Lead. If a subordinate is on a trial, we would consider that to be engaged.</description>
+    <label>Working Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>---</fullName>
+                <default>false</default>
+                <label>---</label>
+            </value>
+            <value>
+                <fullName>In the Grinder</fullName>
+                <default>false</default>
+                <label>In the Grinder</label>
+            </value>
+            <value>
+                <fullName>Engaged</fullName>
+                <default>false</default>
+                <label>Engaged</label>
+            </value>
+            <value>
+                <fullName>Converted/Closed</fullName>
+                <default>false</default>
+                <label>Converted/Closed</label>
+            </value>
+            <value>
+                <fullName>Holding Pattern- From Grinder</fullName>
+                <default>false</default>
+                <label>Holding Pattern- From Grinder</label>
+            </value>
+            <value>
+                <fullName>Holding Pattern- From Engaged</fullName>
+                <default>false</default>
+                <label>Holding Pattern- From Engaged</label>
+            </value>
+            <value>
+                <fullName>Holding Pattern - Former Opportunity</fullName>
+                <default>false</default>
+                <label>Holding Pattern - Former Opportunity</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

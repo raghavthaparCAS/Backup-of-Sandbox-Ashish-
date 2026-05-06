@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BB_Auto_renew__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>To check whether this is an auto renew account</description>
+    <inlineHelpText>To check whether this is an auto renew account</inlineHelpText>
+    <label>Auto renew</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

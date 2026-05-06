@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZP_Account_Owner__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This field identifies the designated Zapyrus representative responsible for managing the account from a business ownership perspective. It allows assignment of a specific internal user who oversees account strategy, relationship management, and revenue growth.</description>
+    <label>Account Owner</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>ZP_Accounts</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

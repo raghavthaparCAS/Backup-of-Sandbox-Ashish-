@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Market_Segment_ZB__c</fullName>
+    <label>Market Segment</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Commercial Pharma</fullName>
+                <default>false</default>
+                <label>Commercial Pharma</label>
+            </value>
+            <value>
+                <fullName>Commercial Medtech</fullName>
+                <default>false</default>
+                <label>Commercial Medtech</label>
+            </value>
+            <value>
+                <fullName>Clinical Biotech</fullName>
+                <default>false</default>
+                <label>Clinical Biotech</label>
+            </value>
+            <value>
+                <fullName>Clinical Medtech</fullName>
+                <default>false</default>
+                <label>Clinical Medtech</label>
+            </value>
+            <value>
+                <fullName>Clinical Vendor</fullName>
+                <default>false</default>
+                <label>Clinical Vendor</label>
+            </value>
+            <value>
+                <fullName>Agency</fullName>
+                <default>false</default>
+                <label>Agency</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

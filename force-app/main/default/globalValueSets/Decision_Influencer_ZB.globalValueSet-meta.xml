@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Yes</fullName>
+        <default>false</default>
+        <label>Yes</label>
+    </customValue>
+    <customValue>
+        <fullName>Champion</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Champion</label>
+    </customValue>
+    <customValue>
+        <fullName>Mobilizer</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Mobilizer</label>
+    </customValue>
+    <masterLabel>Decision Influencer</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZW_Investment_Level__c</fullName>
+    <description>How invested are they currently in Zymewire?</description>
+    <inlineHelpText>How invested are they currently in Zymewire?</inlineHelpText>
+    <label>ZW Investment Level</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>This is a one month evaluation</fullName>
+                <default>false</default>
+                <label>This is a one month evaluation</label>
+            </value>
+            <value>
+                <fullName>Planning on sticking month to month</fullName>
+                <default>false</default>
+                <label>Planning on sticking month to month</label>
+            </value>
+            <value>
+                <fullName>Looking to convert to annual subscription eventually</fullName>
+                <default>false</default>
+                <label>Looking to convert to annual subscription eventually</label>
+            </value>
+            <value>
+                <fullName>Loved it so much they went annual</fullName>
+                <default>false</default>
+                <label>Loved it so much they went annual</label>
+            </value>
+            <value>
+                <fullName>Zymewire is their new best friend</fullName>
+                <default>false</default>
+                <label>Zymewire is their new best friend</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

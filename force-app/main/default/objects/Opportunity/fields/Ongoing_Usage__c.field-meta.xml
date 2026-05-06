@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ongoing_Usage__c</fullName>
+    <description>Product Usage &amp; Project Delivery Scale:
+
+Low: Early stage; the majority of users have not yet reached the formal adoption stage.
+Moderate: Stable usage; the majority of users have successfully reached the adoption stage.
+High: Mature usage; the account has reached the &quot;Value Realized&quot; milestone with special projects delivered.</description>
+    <inlineHelpText>Select the level of product maturity: 
+Low (Pre-adoption for most users), 
+Moderate (Majority of users have adopted), or 
+High (Account has realized full value).</inlineHelpText>
+    <label>Ongoing Usage</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Impact_Level</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stage_ZB__c</fullName>
+    <description>Sales stages for Zebricks Purchase</description>
+    <inlineHelpText>Sales stages for Zebricks Purchase</inlineHelpText>
+    <label>Stage</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Interest Established</fullName>
+                <default>false</default>
+                <label>Interest Established</label>
+            </value>
+            <value>
+                <fullName>Pilot Planning</fullName>
+                <default>false</default>
+                <label>Pilot Planning</label>
+            </value>
+            <value>
+                <fullName>Pilot Execution</fullName>
+                <default>false</default>
+                <label>Pilot Execution</label>
+            </value>
+            <value>
+                <fullName>Pilot Feedback</fullName>
+                <default>false</default>
+                <label>Pilot Feedback</label>
+            </value>
+            <value>
+                <fullName>Paid Pilot</fullName>
+                <default>false</default>
+                <label>Paid Pilot</label>
+            </value>
+            <value>
+                <fullName>Commit</fullName>
+                <default>false</default>
+                <label>Commit</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

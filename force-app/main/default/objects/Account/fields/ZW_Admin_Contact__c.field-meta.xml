@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZW_Admin_Contact__c</fullName>
+    <description>Who is listed on the order form, or elsewhere as the admin contact for Zymewire?</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Who is listed on the order form, or elsewhere as the admin contact for Zymewire?</inlineHelpText>
+    <label>Admin Contact</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

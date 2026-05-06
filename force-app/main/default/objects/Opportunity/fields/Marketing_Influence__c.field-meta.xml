@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Marketing_Influence__c</fullName>
+    <description>Level of marketing influence in converting a lead to- Low - No specific marketing content was shared with the lead- Moderate - At least 1 Marketing Generated content was shared with the lead at least 3 months prior to converting (i.e. blog post, e-book, etc)- High - Inbound leads - Outbound from a marketing campaign</description>
+    <inlineHelpText>Low - No specific marketing content was shared with the lead
+Moderate - At least 1 Marketing Generated content was shared with the lead at least 3 months prior to converting (i.e. blog post, e-book, etc)
+High - Inbound leads - Outbound from a marketing campaign</inlineHelpText>
+    <label>Marketing Influence</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Impact_Level</valueSetName>
+    </valueSet>
+</CustomField>

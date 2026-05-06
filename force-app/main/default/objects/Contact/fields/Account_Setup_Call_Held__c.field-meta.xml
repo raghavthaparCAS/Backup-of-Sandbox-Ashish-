@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Setup_Call_Held__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Checkmark indicates that the User has requested and received 1-on-1 Account Setup/ Orientation training</inlineHelpText>
+    <label>Account Setup Call Held</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

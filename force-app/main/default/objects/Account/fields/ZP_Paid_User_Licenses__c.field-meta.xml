@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZP_Paid_User_Licenses__c</fullName>
+    <description>For:-Zapyrus 
+Captures the total number of paid user licenses purchased by the account under the current contract or subscription agreement. This field represents revenue-generating licenses and is used for billing, revenue calculation, and license management.</description>
+    <externalId>false</externalId>
+    <label>Paid User Licenses</label>
+    <precision>7</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

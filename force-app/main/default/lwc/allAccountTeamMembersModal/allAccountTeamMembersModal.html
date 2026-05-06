@@ -1,0 +1,35 @@
+<template>
+    <lightning-modal-header label="Brand Account Teams"></lightning-modal-header>
+    <lightning-modal-body>
+        <lightning-accordion allow-multiple-sections-open active-section-name={allSections} class="brand-accordion">
+            <template for:each={teams} for:item="team">
+                <lightning-accordion-section class="slds-p-bottom_xx-small" key={team.id} name={team.brandName} label={team.accordionLabel}>
+                    <div class="slds-grid slds-wrap slds-p-left_large user-grid">
+                        <template lwc:if={team.brandCount}>
+                            <template for:each={team.brandTeam} for:item="atm">
+                                <div key={atm.accountUserId}>
+                                    <div class="user slds-grid slds-grid_vertical-align-center slds-grid_align-spread">
+                                        <div class="slds-grid user-details-container slds-grid_vertical-align-center">
+                                            <lightning-icon icon-name='action:user' alternative-text='user' size='small' title='user' class="custom-icon-delete"></lightning-icon>
+                                            <div class="user-details slds-grid slds-grid_vertical">
+                                                    <a data-id={atm.accountUserId} onclick={handleMemberClick}>
+                                                        <p class="user-name">{atm.userName}</p>
+                                                    </a>
+                                                <p class="user-role">{atm.userRole}</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </template>
+                        </template>
+                        <template lwc:else>
+                            <p>
+                                <strong>{team.brandName}</strong> has no team set up for this account
+                            </p>
+                        </template>
+                    </div>
+                </lightning-accordion-section>
+            </template>
+        </lightning-accordion>
+    </lightning-modal-body>
+</template>

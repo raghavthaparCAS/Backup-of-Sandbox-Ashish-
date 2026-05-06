@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LB_Admin_Contact__c</fullName>
+    <description>Stores the name or reference of the primary administrative contact associated with the account from the Labza perspective. This individual is typically responsible for operational coordination, documentation, billing communication, or platform access management.</description>
+    <externalId>false</externalId>
+    <label>Admin Contact</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

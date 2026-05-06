@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lost_at_Stage_X__c</fullName>
+    <description>(new) 1 - PreQualified
+(new-small) 2 - Qualified
+(new-small) 3 - User Demo
+(new-small) 4 - Decision Maker Demo
+(new-small) 5 - Pilot/Trial
+(new-small) 6 - Trial Debrief
+(new-small) 7 - Order Form
+(new-large) 2 - Qualified
+(new-large) 3 - User Demo
+(new-large) 4 - Decision Maker Demo
+(new-large) 5 - Pilot/Trial
+(new-large) 6 - Trial Debrief
+(new-large) 7 - Order Form
+(expd) Speculative</description>
+    <label>Lost at Stage X</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Open</fullName>
+                <default>true</default>
+                <label>Open</label>
+            </value>
+            <value>
+                <fullName>(new) 1 - PreQualified</fullName>
+                <default>false</default>
+                <label>(new) 1 - PreQualified</label>
+            </value>
+            <value>
+                <fullName>(new-small) 2 - Qualified</fullName>
+                <default>false</default>
+                <label>(new-small) 2 - Qualified</label>
+            </value>
+            <value>
+                <fullName>(new-small) 3 - User Demo</fullName>
+                <default>false</default>
+                <label>(new-small) 3 - User Demo</label>
+            </value>
+            <value>
+                <fullName>(new-small) 4 - Decision Maker Demo</fullName>
+                <default>false</default>
+                <label>(new-small) 4 - Decision Maker Demo</label>
+            </value>
+            <value>
+                <fullName>(new-small) 5 - Pilot/Trial</fullName>
+                <default>false</default>
+                <label>(new-small) 5 - Pilot/Trial</label>
+            </value>
+            <value>
+                <fullName>(new-small) 6 - Trial Debrief</fullName>
+                <default>false</default>
+                <label>(new-small) 6 - Trial Debrief</label>
+            </value>
+            <value>
+                <fullName>(new-small) 7 - Order Form</fullName>
+                <default>false</default>
+                <label>(new-small) 7 - Order Form</label>
+            </value>
+            <value>
+                <fullName>(new-large) 2 - Qualified</fullName>
+                <default>false</default>
+                <label>(new-large) 2 - Qualified</label>
+            </value>
+            <value>
+                <fullName>(new-large) 3 - User Demo</fullName>
+                <default>false</default>
+                <label>(new-large) 3 - User Demo</label>
+            </value>
+            <value>
+                <fullName>(new-large) 4 - Decision Maker Demo</fullName>
+                <default>false</default>
+                <label>(new-large) 4 - Decision Maker Demo</label>
+            </value>
+            <value>
+                <fullName>(new-large) 5 - Pilot/Trial</fullName>
+                <default>false</default>
+                <label>(new-large) 5 - Pilot/Trial</label>
+            </value>
+            <value>
+                <fullName>(new-large) 6 - Trial Debrief</fullName>
+                <default>false</default>
+                <label>(new-large) 6 - Trial Debrief</label>
+            </value>
+            <value>
+                <fullName>(new-large) 7 - Order Form</fullName>
+                <default>false</default>
+                <label>(new-large) 7 - Order Form</label>
+            </value>
+            <value>
+                <fullName>1 - Needs Analysis</fullName>
+                <default>false</default>
+                <label>1 - Needs Analysis</label>
+            </value>
+            <value>
+                <fullName>2 - Value Proposition</fullName>
+                <default>false</default>
+                <label>2 - Value Proposition</label>
+            </value>
+            <value>
+                <fullName>3 - Negotiation / Review</fullName>
+                <default>false</default>
+                <label>3 - Negotiation / Review</label>
+            </value>
+            <value>
+                <fullName>(expd) Speculative</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>(expd) Speculative</label>
+            </value>
+            <value>
+                <fullName>_____________</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>_____________</label>
+            </value>
+            <value>
+                <fullName>_________________</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>_________________</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

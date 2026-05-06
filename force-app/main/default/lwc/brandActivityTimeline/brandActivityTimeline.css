@@ -1,0 +1,7 @@
+/* Only keep styles that SLDS cannot provide */
+
+/* View More button size override */
+.slds-button_small {
+    font-size: 12px;
+    padding: 4px 12px;
+}

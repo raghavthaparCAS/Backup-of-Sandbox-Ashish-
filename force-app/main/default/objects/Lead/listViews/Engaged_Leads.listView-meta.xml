@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Engaged_Leads</fullName>
+    <columns>FULL_NAME</columns>
+    <columns>LEAD.COMPANY</columns>
+    <columns>LEAD.STATE</columns>
+    <columns>LEAD.EMAIL</columns>
+    <columns>LEAD.STATUS</columns>
+    <columns>LEAD.CREATED_DATE</columns>
+    <columns>CORE.USERS.ALIAS</columns>
+    <columns>LEAD.UNREAD</columns>
+    <columns>Lead_Direction__c</columns>
+    <columns>Lead_source__c</columns>
+    <columns>CRM_System__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>workingstatus__c</field>
+        <operation>equals</operation>
+        <value>Engaged</value>
+    </filters>
+    <label>Engaged Leads</label>
+</ListView>

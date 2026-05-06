@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TAM_Life_Science_Lab_Suppliers__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Include in TAM - Life Science Lab Suppliers</description>
+    <inlineHelpText>Include in TAM - Life Science Lab Suppliers</inlineHelpText>
+    <label>TAM - Lab Suppliers</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

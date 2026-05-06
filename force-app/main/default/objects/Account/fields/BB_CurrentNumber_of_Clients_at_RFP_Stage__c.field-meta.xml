@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BB_CurrentNumber_of_Clients_at_RFP_Stage__c</fullName>
+    <description>Number of potential clients in the proposal (RFP) stage.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Number of potential clients in the proposal (RFP) stage.</inlineHelpText>
+    <label>Current Number of Clients at RFP Stage</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

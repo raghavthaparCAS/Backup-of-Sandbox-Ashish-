@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>1.  Request</fullName>
+        <default>false</default>
+        <label>1.  Request</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>30</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>1 - (Pre-Qualified)</fullName>
+        <default>false</default>
+        <label>1 - (Pre-Qualified)</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>0</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>1 - Initial Meeting / Pitch</fullName>
+        <default>false</default>
+        <label>1 - Initial Meeting / Pitch</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>10</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>(needs stage assigned)</fullName>
+        <default>false</default>
+        <description>This is a default stage that converted leads get dropped into.  An opportunity can branch to either (new) or (expd) funnels from here.</description>
+        <label>(needs stage assigned)</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>0</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>1 - Prequalified</fullName>
+        <default>false</default>
+        <label>1 - Prequalified</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>0</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>2 - Qualified</fullName>
+        <default>false</default>
+        <label>2 - Qualified</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>10</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>3 - User Demo</fullName>
+        <default>false</default>
+        <label>3 - User Demo</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>25</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>4 - Decision Maker Demo</fullName>
+        <default>false</default>
+        <label>4 - Decision Maker Demo</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>50</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>5 - Pilot/Trial</fullName>
+        <default>false</default>
+        <label>5 - Pilot/Trial</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>70</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>6 - Trial Debrief</fullName>
+        <default>false</default>
+        <label>6 - Trial Debrief</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>80</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>7 - Order Form</fullName>
+        <default>false</default>
+        <label>7 - Order Form</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>90</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>(expd) 9- Implementation</fullName>
+        <default>false</default>
+        <label>(expd) 9- Implementation</label>
+        <closed>true</closed>
+        <forecastCategory>Closed</forecastCategory>
+        <probability>100</probability>
+        <won>true</won>
+    </standardValue>
+    <standardValue>
+        <fullName>(new)-10-Implementation Plan</fullName>
+        <default>false</default>
+        <description>A roll out plan has been established and communicated with the new client</description>
+        <label>(new)-10-Implementation Plan</label>
+        <closed>true</closed>
+        <forecastCategory>Closed</forecastCategory>
+        <probability>100</probability>
+        <won>true</won>
+    </standardValue>
+    <standardValue>
+        <fullName>(new) 11-Invoice Sent</fullName>
+        <default>false</default>
+        <description>We send the first invoice to this customer</description>
+        <label>(new) 11-Invoice Sent</label>
+        <closed>true</closed>
+        <forecastCategory>Closed</forecastCategory>
+        <probability>100</probability>
+        <won>true</won>
+    </standardValue>
+    <standardValue>
+        <fullName>(expd) Speculative</fullName>
+        <default>false</default>
+        <label>(expd) Speculative</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>1</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Needs Analysis</fullName>
+        <default>false</default>
+        <label>Needs Analysis</label>
+        <closed>false</closed>
+        <forecastCategory>Omitted</forecastCategory>
+        <probability>20</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Value Proposition</fullName>
+        <default>false</default>
+        <label>Value Proposition</label>
+        <closed>false</closed>
+        <forecastCategory>Omitted</forecastCategory>
+        <probability>50</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Negotiation/Review</fullName>
+        <default>false</default>
+        <label>Negotiation/Review</label>
+        <closed>false</closed>
+        <forecastCategory>Omitted</forecastCategory>
+        <probability>90</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>2.  Negotiate</fullName>
+        <default>false</default>
+        <label>2.  Negotiate</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>60</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>2 - User Demo</fullName>
+        <default>false</default>
+        <label>2 - User Demo</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>10</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>2 - Feedback &amp; Discovery</fullName>
+        <default>false</default>
+        <label>2 - Feedback &amp; Discovery</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>20</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>3 - Stakeholder / Team Pitch</fullName>
+        <default>false</default>
+        <description>Presenting to the broader team/executives to get &quot;Buy-in.&quot;</description>
+        <label>3 - Stakeholder / Team Pitch</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>40</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>3 - DM Demo</fullName>
+        <default>false</default>
+        <label>3 - DM Demo</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>25</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>4 - Trial</fullName>
+        <default>false</default>
+        <label>4 - Trial</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>50</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>4 - Verbal Agreement</fullName>
+        <default>false</default>
+        <description>Team agrees to move forward; high-level budget/timeline OK&apos;d.</description>
+        <label>4 - Verbal Agreement</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>60</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>5 - Negotiation/Review</fullName>
+        <default>false</default>
+        <label>5 - Negotiation/Review</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>75</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>5 - CDA / NDA Execution</fullName>
+        <default>false</default>
+        <description>Legal baseline established to share sensitive data for scoping.</description>
+        <label>5 - CDA / NDA Execution</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>65</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>5 - Sponsorship Agreement</fullName>
+        <default>false</default>
+        <label>5 - Sponsorship Agreement</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>90</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>5 - Network Agreement</fullName>
+        <default>false</default>
+        <label>5 - Network Agreement</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>75</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>6 - Order Form</fullName>
+        <default>false</default>
+        <label>6 - Order Form</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>90</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>6 - SOW Authoring &amp; Review</fullName>
+        <default>false</default>
+        <description>Drafting the detailed Statement of Work and deliverables.</description>
+        <label>6 - SOW Authoring &amp; Review</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>80</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>7 - Final MSA / Sign-off</fullName>
+        <default>false</default>
+        <description>Final contract signatures and &quot;Redlines&quot; complete.</description>
+        <label>7 - Final MSA / Sign-off</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>95</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>7 - Data Transfer</fullName>
+        <default>false</default>
+        <label>7 - Data Transfer</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>95</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>7 - Final Consulting Agreement / Sign-off</fullName>
+        <default>false</default>
+        <label>7 - Final Consulting Agreement / Sign-off</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>95</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>7 - Final Partnership Agreement / Sign-off</fullName>
+        <default>false</default>
+        <label>7 - Final Partnership Agreement / Sign-off</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>95</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Qualified</fullName>
+        <default>false</default>
+        <description>Upcoming renewal within the next 90 days.</description>
+        <label>Qualified</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>10</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Proposal</fullName>
+        <default>false</default>
+        <description>Renewal notified and new contract/proposal sent.</description>
+        <label>Proposal</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>25</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Exploratory</fullName>
+        <default>false</default>
+        <description>At least 1 meeting held; potential opportunity identified.</description>
+        <label>Exploratory</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>10</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Consideration</fullName>
+        <default>false</default>
+        <description>Prospect has seen the product and is actively considering it.</description>
+        <label>Consideration</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>25</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Evaluation</fullName>
+        <default>false</default>
+        <description>Prospect is evaluating value via a research project or free trial.</description>
+        <label>Evaluation</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>50</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Decision</fullName>
+        <default>false</default>
+        <description>Prospect is deciding on purchase based on evaluation results.</description>
+        <label>Decision</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>75</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Procurement</fullName>
+        <default>false</default>
+        <description>Order form received; legal/security review initiated.</description>
+        <label>Procurement</label>
+        <closed>false</closed>
+        <forecastCategory>Pipeline</forecastCategory>
+        <probability>90</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>X - Lost Opp</fullName>
+        <default>false</default>
+        <label>X - Lost Opp</label>
+        <closed>true</closed>
+        <forecastCategory>Omitted</forecastCategory>
+        <probability>0</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Closed Paid Pilot</fullName>
+        <default>false</default>
+        <description>A paid pilot contract was signed, this will not count as MRR yet. Now time to open up a new “Paid Pilot” Opportunity!</description>
+        <label>Closed Paid Pilot</label>
+        <closed>true</closed>
+        <forecastCategory>Closed</forecastCategory>
+        <probability>100</probability>
+        <won>true</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Closed Won</fullName>
+        <default>false</default>
+        <label>Closed Won</label>
+        <closed>true</closed>
+        <forecastCategory>Omitted</forecastCategory>
+        <probability>100</probability>
+        <won>true</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Closed Lost</fullName>
+        <default>false</default>
+        <label>Closed Lost</label>
+        <closed>true</closed>
+        <forecastCategory>Omitted</forecastCategory>
+        <probability>0</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Closed - Renewed</fullName>
+        <default>false</default>
+        <description>Renewal signed at current or maintenance levels.</description>
+        <label>Closed - Renewed</label>
+        <closed>true</closed>
+        <forecastCategory>Closed</forecastCategory>
+        <probability>100</probability>
+        <won>true</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Closed - Expanded</fullName>
+        <default>false</default>
+        <description>Signed with growth/increased spend.</description>
+        <label>Closed - Expanded</label>
+        <closed>true</closed>
+        <forecastCategory>Closed</forecastCategory>
+        <probability>100</probability>
+        <won>true</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Closed - Churn</fullName>
+        <default>false</default>
+        <description>Contract ended with no renewal.</description>
+        <label>Closed - Churn</label>
+        <closed>true</closed>
+        <forecastCategory>Omitted</forecastCategory>
+        <probability>0</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>Closed - Decreased</fullName>
+        <default>false</default>
+        <description>Contract signed but with reduced MRR.</description>
+        <label>Closed - Decreased</label>
+        <closed>true</closed>
+        <forecastCategory>Closed</forecastCategory>
+        <probability>100</probability>
+        <won>true</won>
+    </standardValue>
+    <standardValue>
+        <fullName>X - Closed / Lost</fullName>
+        <default>false</default>
+        <label>X - Closed / Lost</label>
+        <closed>true</closed>
+        <forecastCategory>Omitted</forecastCategory>
+        <probability>0</probability>
+        <won>false</won>
+    </standardValue>
+    <standardValue>
+        <fullName>7 - Closed / Won</fullName>
+        <default>false</default>
+        <label>7 - Closed / Won</label>
+        <closed>true</closed>
+        <forecastCategory>Closed</forecastCategory>
+        <probability>100</probability>
+        <won>true</won>
+    </standardValue>
+    <standardValue>
+        <fullName>8 - Closed/Won</fullName>
+        <default>false</default>
+        <label>8 - Closed/Won</label>
+        <closed>true</closed>
+        <forecastCategory>Closed</forecastCategory>
+        <probability>100</probability>
+        <won>true</won>
+    </standardValue>
+</StandardValueSet>

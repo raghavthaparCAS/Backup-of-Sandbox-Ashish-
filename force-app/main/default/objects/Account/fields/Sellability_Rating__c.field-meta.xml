@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sellability_Rating__c</fullName>
+    <description>Low is a score of 6 or less
+Medium is a score of 7-9
+High is a score of 10-12</description>
+    <externalId>false</externalId>
+    <formula>IF(Sellability_Score__c &lt; 6, &quot;Low&quot;,
+    IF(Sellability_Score__c &lt;= 10, &quot;Medium&quot;,
+        &quot;High&quot;
+    )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Low is a score of 6 or less
+Medium is a score of 7-9
+High is a score of 10-12</inlineHelpText>
+    <label>Sellability Rating</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

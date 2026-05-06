@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Employee_Count__c</fullName>
+    <description>How many employees does this company have?</description>
+    <label>Employee Count</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1-50</fullName>
+                <default>false</default>
+                <label>1-50</label>
+            </value>
+            <value>
+                <fullName>51-200</fullName>
+                <default>false</default>
+                <label>51-200</label>
+            </value>
+            <value>
+                <fullName>201 +</fullName>
+                <default>false</default>
+                <label>201 +</label>
+            </value>
+            <value>
+                <fullName>&lt;10</fullName>
+                <default>false</default>
+                <label>&lt;10</label>
+            </value>
+            <value>
+                <fullName>11 - 50</fullName>
+                <default>false</default>
+                <label>11 - 50</label>
+            </value>
+            <value>
+                <fullName>51+</fullName>
+                <default>false</default>
+                <label>51+</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

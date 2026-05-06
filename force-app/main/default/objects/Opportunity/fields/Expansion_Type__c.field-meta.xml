@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expansion_Type__c</fullName>
+    <label>Expansion Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Seat Expansion</fullName>
+                <default>false</default>
+                <label>Seat Expansion</label>
+            </value>
+            <value>
+                <fullName>Edition Upgrade</fullName>
+                <default>false</default>
+                <label>Edition Upgrade</label>
+            </value>
+            <value>
+                <fullName>Adjustment to Updated Pricing</fullName>
+                <default>false</default>
+                <label>Adjustment to Updated Pricing</label>
+            </value>
+            <value>
+                <fullName>Price Increase</fullName>
+                <default>false</default>
+                <label>Price Increase</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

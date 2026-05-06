@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Accounts_Marketing_View</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ZW_Account_Status__c</columns>
+    <columns>CORE.USERS.ALIAS</columns>
+    <columns>Addressable_Account__c</columns>
+    <columns>Vertical__c</columns>
+    <columns>Market_Segment__c</columns>
+    <columns>ACCOUNT.URL</columns>
+    <columns>ACCOUNT.ADDRESS1_STREET</columns>
+    <columns>ACCOUNT.ADDRESS1_CITY</columns>
+    <columns>ACCOUNT.ADDRESS1_STATE</columns>
+    <columns>ACCOUNT.ADDRESS1_COUNTRY</columns>
+    <columns>ACCOUNT.ADDRESS1_ZIP</columns>
+    <columns>PARENT_NAME</columns>
+    <columns>Parent_Company__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>Accounts (Marketing View)</label>
+</ListView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Last_time_we_reassessed_relationship__c</fullName>
+    <inlineHelpText>When was the last time we assessed the relationship with the re-sale person?</inlineHelpText>
+    <label>Last time we reassessed relationship</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

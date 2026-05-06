@@ -1,0 +1,52 @@
+<template>
+    <lightning-modal-header label={modalLabel}></lightning-modal-header>
+    
+    <lightning-modal-body>
+        <lightning-record-edit-form 
+            object-api-name="AccountTeamMember" 
+            record-id={recordId} 
+            onsuccess={handleSuccess}
+            >
+            
+            <lightning-messages></lightning-messages>
+            
+            <div class="slds-grid slds-wrap slds-gutters_small">
+                
+                <div class="slds-col slds-size_1-of-2 slds-p-bottom_medium">
+                    <lightning-output-field field-name="AccountId" required></lightning-output-field>
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-p-bottom_medium">
+                    <lightning-output-field field-name="UserId" required></lightning-output-field>
+                </div>
+                
+                <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                    <lightning-input-field field-name="TeamMemberRole" required></lightning-input-field>
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                    <lightning-input-field field-name="AccountAccessLevel" required></lightning-input-field>
+                </div>
+                
+                <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                    <lightning-input-field field-name="OpportunityAccessLevel" required></lightning-input-field>
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                    <lightning-input-field field-name="CaseAccessLevel" required></lightning-input-field>
+                </div>
+                
+                <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                    <lightning-input-field field-name="ContactAccessLevel" required></lightning-input-field>
+                </div>
+                
+            </div>
+
+            
+        </lightning-record-edit-form>
+    </lightning-modal-body>
+
+    <lightning-modal-footer >
+        <div class="slds-align_absolute-center">
+            <lightning-button label="Cancel" onclick={handleCancel} class="slds-m-right_small"></lightning-button>
+            <lightning-button label="Save" variant="brand" type="submit" onclick={handleSave}></lightning-button>
+        </div>
+    </lightning-modal-footer>
+</template>

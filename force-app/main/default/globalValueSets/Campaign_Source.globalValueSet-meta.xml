@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Unknown</fullName>
+        <default>true</default>
+        <label>Unknown</label>
+    </customValue>
+    <customValue>
+        <fullName>001 - LinkedIn Post &quot;5 Tips&quot;</fullName>
+        <default>false</default>
+        <label>001 - LinkedIn Post &quot;5 Tips&quot;</label>
+    </customValue>
+    <customValue>
+        <fullName>002 - Webinar &quot;Salesforce&quot;</fullName>
+        <default>false</default>
+        <label>002 - Webinar &quot;Salesforce&quot;</label>
+    </customValue>
+    <customValue>
+        <fullName>003 - LinkedIn Post &quot;Salesforce&quot;</fullName>
+        <default>false</default>
+        <label>003 - LinkedIn Post &quot;Salesforce&quot;</label>
+    </customValue>
+    <customValue>
+        <fullName>004 - Lunch &amp; Learn Outreach</fullName>
+        <default>false</default>
+        <label>004 - Lunch &amp; Learn Outreach</label>
+    </customValue>
+    <customValue>
+        <fullName>005 - Maria Frane Referral Agreement</fullName>
+        <default>false</default>
+        <label>005 - Maria Frane Referral Agreement</label>
+    </customValue>
+    <customValue>
+        <fullName>006 - Postcards for Racolta Users</fullName>
+        <default>false</default>
+        <label>006 - Postcards for Racolta Users</label>
+    </customValue>
+    <customValue>
+        <fullName>007 - 93K Target (Jan 2017)</fullName>
+        <default>false</default>
+        <label>007 - 93K Target (Jan 2017)</label>
+    </customValue>
+    <customValue>
+        <fullName>008 - Sponsor Atlas (2018)</fullName>
+        <default>false</default>
+        <label>008 - Sponsor Atlas (2018)</label>
+    </customValue>
+    <customValue>
+        <fullName>009 - Sponsor Pipeline Insights (2018)</fullName>
+        <default>false</default>
+        <label>009 - Sponsor Pipeline Insights (2018)</label>
+    </customValue>
+    <customValue>
+        <fullName>010 - Call for Columns (2018)</fullName>
+        <default>false</default>
+        <label>010 - Call for Columns (2018)</label>
+    </customValue>
+    <customValue>
+        <fullName>011 - Nurture Campaign (2018)</fullName>
+        <default>false</default>
+        <label>011 - Nurture Campaign (2018)</label>
+    </customValue>
+    <customValue>
+        <fullName>012 - Google Retargeting</fullName>
+        <default>false</default>
+        <label>012 - Google Retargeting</label>
+    </customValue>
+    <customValue>
+        <fullName>013 - Flagged Events Series</fullName>
+        <default>false</default>
+        <label>013 - Flagged Events Series</label>
+    </customValue>
+    <customValue>
+        <fullName>014 - R&amp;D Spend Report (Outsourcing Pharma)</fullName>
+        <default>false</default>
+        <label>014 - R&amp;D Spend Report (Outsourcing Pharma)</label>
+    </customValue>
+    <customValue>
+        <fullName>015 - Site Summit/Holiday 2019 Mailer - ZW2020</fullName>
+        <default>false</default>
+        <label>015 - Site Summit/Holiday 2019 Mailer - ZW2020</label>
+    </customValue>
+    <customValue>
+        <fullName>Other Campaigns (See lead source description)</fullName>
+        <default>false</default>
+        <label>Other Campaigns (See lead source description)</label>
+    </customValue>
+    <masterLabel>Campaign Source</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MRR_Start_Date_month__c</fullName>
+    <description>This field establishes the day that the MRR impact will take effect.   It must be updated for any closed opps.</description>
+    <inlineHelpText>Pick the day of the first invoice.  Use the first of the of the month if you are unsure.</inlineHelpText>
+    <label>MRR Start Date (month)</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

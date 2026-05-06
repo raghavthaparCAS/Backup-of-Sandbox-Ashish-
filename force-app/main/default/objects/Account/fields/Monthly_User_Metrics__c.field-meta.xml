@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Monthly_User_Metrics__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Should they be included in the monthly user metrics pull?</description>
+    <label>Monthly User Metrics?</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

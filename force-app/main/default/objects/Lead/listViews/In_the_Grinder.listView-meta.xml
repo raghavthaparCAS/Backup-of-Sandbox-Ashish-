@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>In_the_Grinder</fullName>
+    <columns>workingstatus__c</columns>
+    <columns>FULL_NAME</columns>
+    <columns>LEAD.COMPANY</columns>
+    <columns>LEAD.STATUS</columns>
+    <columns>LEAD.LAST_ACTIVITY</columns>
+    <columns>CRM_System__c</columns>
+    <columns>Lead_Direction__c</columns>
+    <columns>LEAD.STATE</columns>
+    <columns>CORE.USERS.LAST_NAME</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>workingstatus__c</field>
+        <operation>equals</operation>
+        <value>In the Grinder</value>
+    </filters>
+    <filters>
+        <field>Lead_Direction__c</field>
+        <operation>equals</operation>
+        <value>Outbound</value>
+    </filters>
+    <label>In Grinder  (outbound)</label>
+</ListView>

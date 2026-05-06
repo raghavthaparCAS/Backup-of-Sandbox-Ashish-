@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>User_Admin_Page__c</fullName>
+    <description>Zymewire Admin page for this user.</description>
+    <inlineHelpText>Zymewire Admin page for this user.</inlineHelpText>
+    <label>User Admin Page</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Url</type>
+</CustomField>

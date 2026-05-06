@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Laura_s_PL</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ACCOUNT.LAST_ACTIVITY</columns>
+    <columns>ZW_Account_Status__c</columns>
+    <columns>Segmentation__c</columns>
+    <columns>Market_Segment__c</columns>
+    <columns>Employee_Count__c</columns>
+    <columns>CRM_System__c</columns>
+    <columns>Champion__c</columns>
+    <columns>ACCOUNT.CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>CORE.USERS.FIRST_NAME</field>
+        <operation>equals</operation>
+        <value>Laura</value>
+    </filters>
+    <label>Laura&apos;s PL</label>
+</ListView>

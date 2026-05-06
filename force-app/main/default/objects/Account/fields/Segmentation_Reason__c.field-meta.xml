@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Segmentation_Reason__c</fullName>
+    <label>Segmentation Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Sponsor</fullName>
+                <default>false</default>
+                <label>Sponsor</label>
+            </value>
+            <value>
+                <fullName>Inactive</fullName>
+                <default>false</default>
+                <label>Inactive</label>
+            </value>
+            <value>
+                <fullName>Acquired</fullName>
+                <default>false</default>
+                <label>Acquired</label>
+            </value>
+            <value>
+                <fullName>Non-Profit (foundation, patient advocacy)</fullName>
+                <default>false</default>
+                <label>Non-Profit (foundation, patient advocacy)</label>
+            </value>
+            <value>
+                <fullName>Doesn&apos;t sell to biotech/pharma</fullName>
+                <default>false</default>
+                <label>Doesn&apos;t sell to biotech/pharma</label>
+            </value>
+            <value>
+                <fullName>Academia/Institution</fullName>
+                <default>false</default>
+                <label>Academia/Institution</label>
+            </value>
+            <value>
+                <fullName>Investment Firm</fullName>
+                <default>false</default>
+                <label>Investment Firm</label>
+            </value>
+            <value>
+                <fullName>Law firm, hiring agency, other</fullName>
+                <default>false</default>
+                <label>Law firm, hiring agency, other</label>
+            </value>
+            <value>
+                <fullName>Focused on generics</fullName>
+                <default>false</default>
+                <label>Focused on generics</label>
+            </value>
+            <value>
+                <fullName>APIs, Excipients or Chemicals</fullName>
+                <default>false</default>
+                <label>APIs, Excipients or Chemicals</label>
+            </value>
+            <value>
+                <fullName>Consulting</fullName>
+                <default>false</default>
+                <label>Consulting</label>
+            </value>
+            <value>
+                <fullName>Commercial Services</fullName>
+                <default>false</default>
+                <label>Commercial Services</label>
+            </value>
+            <value>
+                <fullName>Logistics/Packaging</fullName>
+                <default>false</default>
+                <label>Logistics/Packaging</label>
+            </value>
+            <value>
+                <fullName>Clinical Site</fullName>
+                <default>false</default>
+                <label>Clinical Site</label>
+            </value>
+            <value>
+                <fullName>Equipment</fullName>
+                <default>false</default>
+                <label>Equipment</label>
+            </value>
+            <value>
+                <fullName>Catalogue Products</fullName>
+                <default>false</default>
+                <label>Catalogue Products</label>
+            </value>
+            <value>
+                <fullName>&lt;5 BDs AND Sells to other verticals</fullName>
+                <default>false</default>
+                <label>&lt;5 BDs AND Sells to other verticals</label>
+            </value>
+            <value>
+                <fullName>&lt;5 BDs</fullName>
+                <default>false</default>
+                <label>&lt;5 BDs</label>
+            </value>
+            <value>
+                <fullName>Sells to other verticals</fullName>
+                <default>false</default>
+                <label>Sells to other verticals</label>
+            </value>
+            <value>
+                <fullName>No LinkedIn</fullName>
+                <default>false</default>
+                <label>No LinkedIn</label>
+            </value>
+            <value>
+                <fullName>Supply Chain</fullName>
+                <default>false</default>
+                <label>Supply Chain</label>
+            </value>
+            <value>
+                <fullName>Gold</fullName>
+                <default>false</default>
+                <label>Gold</label>
+            </value>
+            <value>
+                <fullName>Sells only to MedTech</fullName>
+                <default>false</default>
+                <label>Sells only to MedTech</label>
+            </value>
+            <value>
+                <fullName>&lt;3 BDs</fullName>
+                <default>false</default>
+                <label>&lt;3 BDs</label>
+            </value>
+            <value>
+                <fullName>3-10 BDs</fullName>
+                <default>false</default>
+                <label>3-10 BDs</label>
+            </value>
+            <value>
+                <fullName>11+ BDs</fullName>
+                <default>false</default>
+                <label>11+ BDs</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

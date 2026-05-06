@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>User_Type__c</fullName>
+    <label>User Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Paying - User</fullName>
+                <default>false</default>
+                <label>Paying - User</label>
+            </value>
+            <value>
+                <fullName>Paying - Admin/Support</fullName>
+                <default>false</default>
+                <label>Paying - Admin/Support</label>
+            </value>
+            <value>
+                <fullName>Paying - Manager/Exec</fullName>
+                <default>false</default>
+                <label>Paying - Manager/Exec</label>
+            </value>
+            <value>
+                <fullName>Paying - Trial (existing Account)</fullName>
+                <default>false</default>
+                <label>Paying - Trial (existing Account)</label>
+            </value>
+            <value>
+                <fullName>Trial - New Account</fullName>
+                <default>false</default>
+                <label>Trial - New Account</label>
+            </value>
+            <value>
+                <fullName>Promo</fullName>
+                <default>false</default>
+                <label>Promo</label>
+            </value>
+            <value>
+                <fullName>Inactive / Moved</fullName>
+                <default>false</default>
+                <label>Inactive / Moved</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

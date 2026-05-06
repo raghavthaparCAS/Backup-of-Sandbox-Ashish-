@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Services_Categories__c</fullName>
+    <description>What kinds of service areas and categories does this account fit into?</description>
+    <inlineHelpText>What does this company do and what services do they offer?</inlineHelpText>
+    <label>Account Services &amp; Categories</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

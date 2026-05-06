@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BB_Modality__c</fullName>
+    <description>Describes the type of therapeutic approach or technology used</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Describes the type of therapeutic approach or technology used</inlineHelpText>
+    <label>Modality</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

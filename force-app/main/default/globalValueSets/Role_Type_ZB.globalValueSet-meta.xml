@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Operations</fullName>
+        <default>false</default>
+        <label>Operations</label>
+    </customValue>
+    <customValue>
+        <fullName>Sales</fullName>
+        <default>false</default>
+        <label>Sales</label>
+    </customValue>
+    <customValue>
+        <fullName>Project Manager</fullName>
+        <default>false</default>
+        <label>Project Manager</label>
+    </customValue>
+    <customValue>
+        <fullName>Recruitment</fullName>
+        <default>false</default>
+        <label>Recruitment</label>
+    </customValue>
+    <customValue>
+        <fullName>Patient Engagement</fullName>
+        <default>false</default>
+        <label>Patient Engagement</label>
+    </customValue>
+    <customValue>
+        <fullName>Advocacy</fullName>
+        <default>false</default>
+        <label>Advocacy</label>
+    </customValue>
+    <customValue>
+        <fullName>Strategy</fullName>
+        <default>false</default>
+        <label>Strategy</label>
+    </customValue>
+    <customValue>
+        <fullName>Proposal</fullName>
+        <default>false</default>
+        <label>Proposal</label>
+    </customValue>
+    <customValue>
+        <fullName>Government Affairs</fullName>
+        <default>false</default>
+        <label>Government Affairs</label>
+    </customValue>
+    <customValue>
+        <fullName>Market Access</fullName>
+        <default>false</default>
+        <label>Market Access</label>
+    </customValue>
+    <customValue>
+        <fullName>Medical Affairs</fullName>
+        <default>false</default>
+        <label>Medical Affairs</label>
+    </customValue>
+    <customValue>
+        <fullName>Marketing</fullName>
+        <default>false</default>
+        <label>Marketing</label>
+    </customValue>
+    <customValue>
+        <fullName>Diversity</fullName>
+        <default>false</default>
+        <label>Diversity</label>
+    </customValue>
+    <customValue>
+        <fullName>Executive</fullName>
+        <default>false</default>
+        <label>Executive</label>
+    </customValue>
+    <customValue>
+        <fullName>Regulatory</fullName>
+        <default>false</default>
+        <label>Regulatory</label>
+    </customValue>
+    <customValue>
+        <fullName>Consultant</fullName>
+        <default>false</default>
+        <label>Consultant</label>
+    </customValue>
+    <customValue>
+        <fullName>Patient Support</fullName>
+        <default>false</default>
+        <label>Patient Support</label>
+    </customValue>
+    <customValue>
+        <fullName>Procurement</fullName>
+        <default>false</default>
+        <label>Procurement</label>
+    </customValue>
+    <masterLabel>Role Type</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

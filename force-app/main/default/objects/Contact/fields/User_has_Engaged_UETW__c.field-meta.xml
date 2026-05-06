@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>User_has_Engaged_UETW__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Checkmark indicates that new User has engaged at least once since signing up/Activating their account (i.e. &quot;UETW&quot; &gt;=1). This field is important when a user has not had a Setup call and/or does not respond readily to Customer Success team</inlineHelpText>
+    <label>User has Engaged (UETW)</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

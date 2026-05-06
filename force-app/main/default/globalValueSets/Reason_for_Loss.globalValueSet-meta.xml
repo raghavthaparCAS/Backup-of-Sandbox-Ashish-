@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Poor Qualification</fullName>
+        <default>false</default>
+        <label>Poor Qualification</label>
+    </customValue>
+    <customValue>
+        <fullName>Price</fullName>
+        <default>false</default>
+        <label>Price</label>
+    </customValue>
+    <customValue>
+        <fullName>Competition</fullName>
+        <default>false</default>
+        <label>Competition</label>
+    </customValue>
+    <customValue>
+        <fullName>Need</fullName>
+        <default>false</default>
+        <label>Need</label>
+    </customValue>
+    <customValue>
+        <fullName>Timing</fullName>
+        <default>false</default>
+        <label>Timing</label>
+    </customValue>
+    <customValue>
+        <fullName>Product</fullName>
+        <default>false</default>
+        <label>Product</label>
+    </customValue>
+    <customValue>
+        <fullName>Unclear</fullName>
+        <default>false</default>
+        <label>Unclear</label>
+    </customValue>
+    <customValue>
+        <fullName>Lack of ROI</fullName>
+        <default>false</default>
+        <label>Lack of ROI</label>
+    </customValue>
+    <customValue>
+        <fullName>Non-payment</fullName>
+        <default>false</default>
+        <label>Non-payment</label>
+    </customValue>
+    <customValue>
+        <fullName>Merger / Acquisition</fullName>
+        <default>false</default>
+        <label>Merger / Acquisition</label>
+    </customValue>
+    <customValue>
+        <fullName>Bankruptcy / Insolvency</fullName>
+        <default>false</default>
+        <label>Bankruptcy / Insolvency</label>
+    </customValue>
+    <customValue>
+        <fullName>Rejected standard pricing</fullName>
+        <default>false</default>
+        <label>Rejected standard pricing</label>
+    </customValue>
+    <description>Main reason your believed the prospect didn&apos;t want to buy</description>
+    <masterLabel>Reason for Loss</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

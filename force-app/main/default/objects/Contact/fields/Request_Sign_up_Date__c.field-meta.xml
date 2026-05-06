@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Request_Sign_up_Date__c</fullName>
+    <inlineHelpText>Please indicate the date that the request was received to provide this user with access to Zymewire, or the day that the user signed-up on the Zymewire website</inlineHelpText>
+    <label>Request/ Sign-up Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Date</type>
+</CustomField>

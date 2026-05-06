@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Considered_in_bio_service_provider_TAM__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Is this account officially part of our total addressable market for biotech service providers?</description>
+    <label>Include in TAM - biotech service market</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

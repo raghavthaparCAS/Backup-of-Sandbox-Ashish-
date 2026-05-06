@@ -1,0 +1,62 @@
+<template>
+    <article class="slds-card">
+        <template lwc:if={showSpinner}>
+            <lightning-spinner alternative-text="Loading" size="small"></lightning-spinner>
+        </template>
+        
+        <div class="slds-card__header slds-grid slds-grid_vertical-align-center slds-p-vertical_small slds-m-bottom_none">
+            <header class="slds-media slds-media_center slds-has-flexi-truncate">
+                <div class="slds-media__figure">
+                    <lightning-icon icon-name="standard:team_member" alternative-text="team_member" size="medium"></lightning-icon>
+                </div>
+                <div class="slds-media__body">
+                    <h3 class="slds-text-heading_small slds-truncate" title="Account Team">
+                        <strong>{userBrand} Account Team ({accountTeamSize})</strong>
+                    </h3>
+                </div>
+            </header>
+            <div class="slds-no-flex">
+                <lightning-button label="Add Team Member" variant="brand" onclick={handleAddTeamMember}></lightning-button>
+            </div>
+        </div>
+        
+        <hr class="slds-m-around_none"/>
+        
+        <div class="slds-card__body scrollable-body slds-m-vertical_none">
+            <div class="body slds-grid slds-grid_vertical slds-p-around_medium">
+                <template lwc:if={accountTeamSize}>
+                    <template for:each={brandAccountTeam} for:item="atm">
+                        <div key={atm.accountUserId}>
+                            <div class="user slds-grid slds-grid_vertical-align-center slds-grid_align-spread">
+                                <div class="slds-grid user-details-container slds-grid_vertical-align-center">
+                                    <lightning-icon icon-name="action:user" alternative-text="user" size="small" title="user" class="custom-icon-delete slds-m-right_small"></lightning-icon>
+                                    <div class="user-details slds-grid slds-grid_vertical">
+                                        <strong data-id={atm.accountUserId} onclick={handleMemberClick}>
+                                            <a>
+                                                <p class="user-name">{atm.userName}</p>
+                                            </a>
+                                        </strong>
+                                        <p class="user-role">{atm.userRole}</p>
+                                    </div>
+                                </div>
+
+                                <div class="slds-grid action-grid">
+                                    <lightning-button-icon icon-name="utility:edit" variant="border-filled" alternative-text="Edit Team Member" class="icon slds-m-right_xx-small" title="Edit Team Member" data-id={atm.accountUserId} data-name={atm.userName} onclick={handleMemberEdit}></lightning-button-icon>
+                                    <lightning-button-icon icon-name="utility:delete" variant="border-filled" alternative-text="Delete Team Member" class="icon icon-delete" title="Delete Team Member" data-id={atm.accountUserId} onclick={openConfirmationModal}></lightning-button-icon>
+                                </div>
+                            </div>
+                        </div>
+                    </template>
+                </template>
+
+                <template lwc:else>
+                    <p>{userBrand} has no active account team members. Use <strong><em>'View All'</em></strong> to see all brand team members, or <strong><em>'Add Team Member'</em></strong> to get started.</p>
+                </template>
+            </div>
+        </div>
+
+        <footer class="slds-card__footer slds-m-top_none">
+            <lightning-button aria-haspopup="dialog" variant="normal" label="View All" onclick={openTeamsModal}></lightning-button>
+        </footer>
+    </article>
+</template>

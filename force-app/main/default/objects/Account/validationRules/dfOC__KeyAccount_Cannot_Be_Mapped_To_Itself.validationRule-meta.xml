@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>dfOC__KeyAccount_Cannot_Be_Mapped_To_Itself</fullName>
+    <active>false</active>
+    <description>This VR ensures that no key account can be map to itself</description>
+    <errorConditionFormula>!ISNEW() &amp;&amp; Id  =  dfOC__KeyAccount__c</errorConditionFormula>
+    <errorDisplayField>dfOC__KeyAccount__c</errorDisplayField>
+    <errorMessage>KeyAccount cannot be map to itself</errorMessage>
+</ValidationRule>

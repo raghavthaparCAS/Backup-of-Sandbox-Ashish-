@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>saasoptics__chargify_id__c</fullName>
+    <deprecated>false</deprecated>
+    <description>ID of the Customer Record in Maxio AB</description>
+    <externalId>false</externalId>
+    <label>Maxio AB ID</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

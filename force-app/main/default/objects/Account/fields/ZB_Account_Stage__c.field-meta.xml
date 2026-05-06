@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZB_Account_Stage__c</fullName>
+    <label>Account Stage</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Stage 1 - 0-90 Days (Onboarding)</fullName>
+                <default>false</default>
+                <label>Stage 1 - 0-90 Days (Onboarding)</label>
+            </value>
+            <value>
+                <fullName>Stage 2 - 91-180 Days (Growth)</fullName>
+                <default>false</default>
+                <label>Stage 2 - 91-180 Days (Growth)</label>
+            </value>
+            <value>
+                <fullName>Stage 3 - 180+ Days (Established)</fullName>
+                <default>false</default>
+                <label>Stage 3 - 180+ Days (Established)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Relation_Score__c</fullName>
+    <description>What is the score for the relationship with the top commercial position?</description>
+    <externalId>false</externalId>
+    <inlineHelpText>0 - Poor / Negative Relationship
+1 - No Relationship / Unknown
+2 - Supplier
+3 - Preferred Vendor
+4 - Strategic Partner
+5 - Trusted Advisor</inlineHelpText>
+    <label>Relation Score</label>
+    <precision>1</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

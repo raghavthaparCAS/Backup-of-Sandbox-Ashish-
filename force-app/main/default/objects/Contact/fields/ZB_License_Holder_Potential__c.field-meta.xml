@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZB_License_Holder_Potential__c</fullName>
+    <label>License Holder Potential</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Primary POC for PAGs</fullName>
+                <default>false</default>
+                <label>Primary POC for PAGs</label>
+            </value>
+            <value>
+                <fullName>Supports Advocacy Team</fullName>
+                <default>false</default>
+                <label>Supports Advocacy Team</label>
+            </value>
+            <value>
+                <fullName>Manages PAG-related Team</fullName>
+                <default>false</default>
+                <label>Manages PAG-related Team</label>
+            </value>
+            <value>
+                <fullName>Accountable for PAG Strategy</fullName>
+                <default>false</default>
+                <label>Accountable for PAG Strategy</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

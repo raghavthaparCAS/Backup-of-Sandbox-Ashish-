@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Competitor_Analysis__c</fullName>
+    <description>Is this account using other competitive products? (Check any that apply)</description>
+    <label>Competitor Analysis</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>--</fullName>
+                <default>true</default>
+                <label>--</label>
+            </value>
+            <value>
+                <fullName>ZoomInfo</fullName>
+                <default>false</default>
+                <label>ZoomInfo</label>
+            </value>
+            <value>
+                <fullName>Citeline / Informa</fullName>
+                <default>false</default>
+                <label>Citeline / Informa</label>
+            </value>
+            <value>
+                <fullName>Biopharm Insight</fullName>
+                <default>false</default>
+                <label>Biopharm Insight (Global Data)</label>
+            </value>
+            <value>
+                <fullName>Global Data</fullName>
+                <default>false</default>
+                <label>Global Data</label>
+            </value>
+            <value>
+                <fullName>Cortellis (Clarivate Analytics)</fullName>
+                <default>false</default>
+                <label>Cortellis (Clarivate Analytics)</label>
+            </value>
+            <value>
+                <fullName>Evaluate Pharma</fullName>
+                <default>false</default>
+                <label>Evaluate Pharma</label>
+            </value>
+            <value>
+                <fullName>Lusha</fullName>
+                <default>false</default>
+                <label>Lusha</label>
+            </value>
+            <value>
+                <fullName>LinkedIn Sales Navigator</fullName>
+                <default>false</default>
+                <label>LinkedIn Sales Navigator</label>
+            </value>
+            <value>
+                <fullName>Nudge.ai (now acquired by Affinity)</fullName>
+                <default>false</default>
+                <label>Nudge.ai (now acquired by Affinity)</label>
+            </value>
+            <value>
+                <fullName>Crunchbase</fullName>
+                <default>false</default>
+                <label>Crunchbase</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>BioPharmguy</fullName>
+                <default>false</default>
+                <label>BioPharmguy</label>
+            </value>
+            <value>
+                <fullName>Biotech Gate</fullName>
+                <default>false</default>
+                <label>Biotech Gate</label>
+            </value>
+            <value>
+                <fullName>CentreWatch</fullName>
+                <default>false</default>
+                <label>CentreWatch</label>
+            </value>
+            <value>
+                <fullName>Monocl</fullName>
+                <default>false</default>
+                <label>Monocl</label>
+            </value>
+            <value>
+                <fullName>SciLeads</fullName>
+                <default>false</default>
+                <label>SciLeads</label>
+            </value>
+            <value>
+                <fullName>Everstring</fullName>
+                <default>false</default>
+                <label>Everstring</label>
+            </value>
+            <value>
+                <fullName>Seamless.ai</fullName>
+                <default>false</default>
+                <label>Seamless.ai</label>
+            </value>
+            <value>
+                <fullName>Pitchbook</fullName>
+                <default>false</default>
+                <label>Pitchbook</label>
+            </value>
+            <value>
+                <fullName>PharmaCircle</fullName>
+                <default>false</default>
+                <label>PharmaCircle</label>
+            </value>
+            <value>
+                <fullName>Cognism</fullName>
+                <default>false</default>
+                <label>Cognism</label>
+            </value>
+            <value>
+                <fullName>Amplion</fullName>
+                <default>false</default>
+                <label>Amplion</label>
+            </value>
+            <value>
+                <fullName>CipherBio</fullName>
+                <default>false</default>
+                <label>CipherBio</label>
+            </value>
+            <value>
+                <fullName>Contify</fullName>
+                <default>false</default>
+                <label>Contify</label>
+            </value>
+            <value>
+                <fullName>Biospace</fullName>
+                <default>false</default>
+                <label>Biospace</label>
+            </value>
+            <value>
+                <fullName>In House BI tool</fullName>
+                <default>false</default>
+                <label>In House BI tool</label>
+            </value>
+            <value>
+                <fullName>SciFinder</fullName>
+                <default>false</default>
+                <label>SciFinder</label>
+            </value>
+            <value>
+                <fullName>BiomedTracker (informa)</fullName>
+                <default>false</default>
+                <label>BiomedTracker (informa)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

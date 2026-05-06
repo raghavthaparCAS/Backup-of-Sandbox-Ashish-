@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Zapyrus_Client_Relationship_Score__c</fullName>
+    <inlineHelpText>1 - They value our relationship
+2 - They respect me
+3 - They are friendly with me
+4 - They like me
+5 - They know my name
+6 - I&apos;m a stranger to them</inlineHelpText>
+    <label>Zapyrus Client Relationship Score</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1 - They value our relationship</fullName>
+                <default>false</default>
+                <label>1 - They value our relationship</label>
+            </value>
+            <value>
+                <fullName>2 - They respect me</fullName>
+                <default>false</default>
+                <label>2 - They respect me</label>
+            </value>
+            <value>
+                <fullName>3 - They are friendly with me</fullName>
+                <default>false</default>
+                <label>3 - They are friendly with me</label>
+            </value>
+            <value>
+                <fullName>4 - They like me</fullName>
+                <default>false</default>
+                <label>4 - They like me</label>
+            </value>
+            <value>
+                <fullName>5 - They know my name</fullName>
+                <default>false</default>
+                <label>5 - They know my name</label>
+            </value>
+            <value>
+                <fullName>6 - I&apos;m a stranger to them</fullName>
+                <default>false</default>
+                <label>6 - I&apos;m a stranger to them</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

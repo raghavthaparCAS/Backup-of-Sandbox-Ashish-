@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Unknown (Needs defining)</fullName>
+        <default>true</default>
+        <label>Unknown (Needs defining)</label>
+    </customValue>
+    <customValue>
+        <fullName>Clinical</fullName>
+        <default>false</default>
+        <label>Clinical</label>
+    </customValue>
+    <customValue>
+        <fullName>Manufacturing</fullName>
+        <default>false</default>
+        <label>Manufacturing</label>
+    </customValue>
+    <customValue>
+        <fullName>Discovery / Preclinical</fullName>
+        <default>false</default>
+        <label>Discovery / Preclinical</label>
+    </customValue>
+    <customValue>
+        <fullName>Software</fullName>
+        <default>false</default>
+        <label>Software</label>
+    </customValue>
+    <customValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </customValue>
+    <customValue>
+        <fullName>Sponsor</fullName>
+        <default>false</default>
+        <label>Sponsor</label>
+    </customValue>
+    <customValue>
+        <fullName>Design &amp; Engineering</fullName>
+        <default>false</default>
+        <label>Design &amp; Engineering</label>
+    </customValue>
+    <customValue>
+        <fullName>Quality/QMS</fullName>
+        <default>false</default>
+        <label>Quality/QMS</label>
+    </customValue>
+    <customValue>
+        <fullName>Commercial Services</fullName>
+        <default>false</default>
+        <label>Commercial Services</label>
+    </customValue>
+    <customValue>
+        <fullName>Site / Site Network</fullName>
+        <default>false</default>
+        <label>Site / Site Network</label>
+    </customValue>
+    <customValue>
+        <fullName>Site Strategy</fullName>
+        <default>false</default>
+        <label>Site Strategy</label>
+    </customValue>
+    <customValue>
+        <fullName>Other Clinical Services</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Other Clinical Services</label>
+    </customValue>
+    <customValue>
+        <fullName>Insurance</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Insurance</label>
+    </customValue>
+    <customValue>
+        <fullName>Drug Development</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Drug Development</label>
+    </customValue>
+    <customValue>
+        <fullName>CMO/CDMO</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>CMO/CDMO</label>
+    </customValue>
+    <customValue>
+        <fullName>Trial Management</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Trial Management</label>
+    </customValue>
+    <customValue>
+        <fullName>Regulatory</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Regulatory</label>
+    </customValue>
+    <customValue>
+        <fullName>Non-Addressable</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Non-Addressable</label>
+    </customValue>
+    <customValue>
+        <fullName>Staffing</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Staffing</label>
+    </customValue>
+    <customValue>
+        <fullName>CRO</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>CRO</label>
+    </customValue>
+    <customValue>
+        <fullName>Logistics &amp; Packaging</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Logistics &amp; Packaging</label>
+    </customValue>
+    <customValue>
+        <fullName>Clinical Software</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Clinical Software</label>
+    </customValue>
+    <customValue>
+        <fullName>Clinical Trial Site/Network</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Clinical Trial Site/Network</label>
+    </customValue>
+    <customValue>
+        <fullName>Lab/Lab Services</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Lab/Lab Services</label>
+    </customValue>
+    <customValue>
+        <fullName>Finance (Private Equity, Investment, etc...)</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Finance (Private Equity, Investment, etc...)</label>
+    </customValue>
+    <customValue>
+        <fullName>Academia</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Academia</label>
+    </customValue>
+    <customValue>
+        <fullName>Government</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Government</label>
+    </customValue>
+    <customValue>
+        <fullName>Consulting and other professional services</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Consulting and other professional services</label>
+    </customValue>
+    <customValue>
+        <fullName>Multiple</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Multiple</label>
+    </customValue>
+    <customValue>
+        <fullName>Other Manufacturing Services (Equipment, Processing, etc...)</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Other Manufacturing Services (Equipment, Processing, etc...)</label>
+    </customValue>
+    <description>Which category would the company primarily be considered for?</description>
+    <masterLabel>Market Segment</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

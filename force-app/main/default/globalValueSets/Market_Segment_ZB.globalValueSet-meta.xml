@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Commercial Pharma</fullName>
+        <default>false</default>
+        <label>Commercial Pharma</label>
+    </customValue>
+    <customValue>
+        <fullName>Commercial Medtech</fullName>
+        <default>false</default>
+        <label>Commercial Medtech</label>
+    </customValue>
+    <customValue>
+        <fullName>Clinical Biotech</fullName>
+        <default>false</default>
+        <label>Clinical Biotech</label>
+    </customValue>
+    <customValue>
+        <fullName>Clinical Medtech</fullName>
+        <default>false</default>
+        <label>Clinical Medtech</label>
+    </customValue>
+    <customValue>
+        <fullName>Clinical Vendor</fullName>
+        <default>false</default>
+        <label>Clinical Vendor</label>
+    </customValue>
+    <customValue>
+        <fullName>Agency</fullName>
+        <default>false</default>
+        <label>Agency</label>
+    </customValue>
+    <masterLabel>Market Segment</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

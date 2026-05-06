@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BB_BioBackers_Services_of_Interest__c</fullName>
+    <description>Indicates which BioBackers services the organization is interested in (e.g., fundraising support, partnerships).</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Indicates which BioBackers services the organization is interested in (e.g., fundraising support, partnerships).</inlineHelpText>
+    <label>BioBackers Services of Interest</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

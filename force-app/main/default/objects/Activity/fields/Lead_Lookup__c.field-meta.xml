@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lead_Lookup__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>When a new task is created at the lead object, this field is populated with the lead ID to lookup to the lead.</description>
+    <label>Lead Lookup</label>
+    <referenceTo>Lead</referenceTo>
+    <relationshipLabel>Activities</relationshipLabel>
+    <relationshipName>Activities</relationshipName>
+    <required>false</required>
+    <type>Lookup</type>
+</CustomField>

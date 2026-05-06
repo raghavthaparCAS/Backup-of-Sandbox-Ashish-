@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Edition__c</fullName>
+    <description>The edition of Zymewire that this client is subscribed to.</description>
+    <inlineHelpText>What edition of Zymewire is this client subscribed to?</inlineHelpText>
+    <label>Edition</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Helpful</fullName>
+                <default>false</default>
+                <label>Helpful</label>
+            </value>
+            <value>
+                <fullName>Organized</fullName>
+                <default>false</default>
+                <label>Organized</label>
+            </value>
+            <value>
+                <fullName>SuperPowers</fullName>
+                <default>false</default>
+                <label>SuperPowers</label>
+            </value>
+            <value>
+                <fullName>Zoudini</fullName>
+                <default>false</default>
+                <label>Zoudini</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Essentials</fullName>
+                <default>false</default>
+                <label>Essentials (Bolt)</label>
+            </value>
+            <value>
+                <fullName>Enriched</fullName>
+                <default>false</default>
+                <label>Enriched</label>
+            </value>
+            <value>
+                <fullName>Professional</fullName>
+                <default>false</default>
+                <label>Professional (Pro)</label>
+            </value>
+            <value>
+                <fullName>Core</fullName>
+                <default>false</default>
+                <label>Core</label>
+            </value>
+            <value>
+                <fullName>Plus</fullName>
+                <default>false</default>
+                <label>Plus</label>
+            </value>
+            <value>
+                <fullName>Pro</fullName>
+                <default>false</default>
+                <label>Pro</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

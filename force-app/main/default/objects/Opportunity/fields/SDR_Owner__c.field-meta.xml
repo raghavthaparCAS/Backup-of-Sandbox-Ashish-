@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SDR_Owner__c</fullName>
+    <description>Who was the SDR that was originally responsible for the lead?</description>
+    <label>SDR Owner</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>--</fullName>
+                <default>true</default>
+                <label>- No SDR -</label>
+            </value>
+            <value>
+                <fullName>Anthony Legere</fullName>
+                <default>false</default>
+                <label>Anthony Legere</label>
+            </value>
+            <value>
+                <fullName>Evelina Vancevica</fullName>
+                <default>false</default>
+                <label>Evelina Vancevica</label>
+            </value>
+            <value>
+                <fullName>Claude Duval</fullName>
+                <default>false</default>
+                <label>Claude Duval</label>
+            </value>
+            <value>
+                <fullName>Alec de la Durantaye</fullName>
+                <default>false</default>
+                <label>Alec de la Durantaye</label>
+            </value>
+            <value>
+                <fullName>Darren Rodenhizer</fullName>
+                <default>false</default>
+                <label>Darren Rodenhizer</label>
+            </value>
+            <value>
+                <fullName>Victoria Ly</fullName>
+                <default>false</default>
+                <label>Victoria Ly</label>
+            </value>
+            <value>
+                <fullName>Laura Perilli</fullName>
+                <default>false</default>
+                <label>Laura Perilli</label>
+            </value>
+            <value>
+                <fullName>Elle Seigel</fullName>
+                <default>false</default>
+                <label>Elle Seigel</label>
+            </value>
+            <value>
+                <fullName>Payton Mackwood</fullName>
+                <default>false</default>
+                <label>Payton Mackwood</label>
+            </value>
+            <value>
+                <fullName>Dylan Monsinger</fullName>
+                <default>false</default>
+                <label>Dylan Monsinger</label>
+            </value>
+            <value>
+                <fullName>Daniel Pulcina</fullName>
+                <default>false</default>
+                <label>Daniel Pulcina</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

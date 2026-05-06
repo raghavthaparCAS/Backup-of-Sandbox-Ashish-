@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BB_Target_Round_Amount__c</fullName>
+    <description>The total funding amount the company aims to raise in the current round.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The total funding amount the company aims to raise in the current round.</inlineHelpText>
+    <label>Target Round Amount</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

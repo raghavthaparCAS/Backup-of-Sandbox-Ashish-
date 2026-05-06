@@ -1,0 +1,601 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expansion_Opportunity</fullName>
+    <active>true</active>
+    <businessProcess>Expansion Sales Opportunity</businessProcess>
+    <description>Expansion opportunities from existing customer accounts</description>
+    <label>Expansion Opportunity</label>
+    <picklistValues>
+        <picklist>BB_Commercial_Status__c</picklist>
+        <values>
+            <fullName>Add-on %2F Expansion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reactivation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renewal</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>BB_Opportunity_types__c</picklist>
+        <values>
+            <fullName>Consulting engagement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Network addition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Partnership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Subscription</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>BB_Relationship_Type__c</picklist>
+        <values>
+            <fullName>Existing customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New customer</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CSM_Touchpoints__c</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moderate</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Campaign_Source__c</picklist>
+        <values>
+            <fullName>001 - LinkedIn Post %225 Tips%22</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>002 - Webinar %22Salesforce%22</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>003 - LinkedIn Post %22Salesforce%22</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>004 - Lunch %26 Learn Outreach</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>005 - Maria Frane Referral Agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>006 - Postcards for Racolta Users</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>007 - 93K Target %28Jan 2017%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>008 - Sponsor Atlas %282018%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>009 - Sponsor Pipeline Insights %282018%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>010 - Call for Columns %282018%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>011 - Nurture Campaign %282018%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>012 - Google Retargeting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>013 - Flagged Events Series</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>014 - R%26D Spend Report %28Outsourcing Pharma%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>015 - Site Summit%2FHoliday 2019 Mailer - ZW2020</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other Campaigns %28See lead source description%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unknown</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Decrease_Type__c</picklist>
+        <values>
+            <fullName>Churn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Edition Reduction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>User Reduction</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Executive_Engagement__c</picklist>
+        <values>
+            <fullName>None</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Optimal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Some</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Expansion_Type__c</picklist>
+        <values>
+            <fullName>Edition Upgrade</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Price Increase</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seat Expansion</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ForBBNetworkAddition_Account_status__c</picklist>
+        <values>
+            <fullName>Data</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Free</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sponsored</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Subscription</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ForecastCategoryName</picklist>
+        <values>
+            <fullName>Best Case</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Omitted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pipeline</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LeadSource</picklist>
+        <values>
+            <fullName>Advertisement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cold Outreach</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Content</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expansion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Partner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Previous User</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Public Relations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trade Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unknown</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Web</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Word of mouth</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lead_Direction__c</picklist>
+        <values>
+            <fullName>Inbound</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outbound</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unknown - Needs Defining</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Loss_Reason__c</picklist>
+        <values>
+            <fullName>Deprioritized</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Restructure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Value</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lost_at_Stage_X_CS__c</picklist>
+        <values>
+            <fullName>1 - Needs Analysis</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>2 - Value Proposition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3 - Negotiation %2F Review</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lost_at_Stage_X__c</picklist>
+        <values>
+            <fullName>1 - Needs Analysis</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>2 - Value Proposition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3 - Negotiation %2F Review</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Marketing_Influence__c</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moderate</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Objective__c</picklist>
+        <values>
+            <fullName>Churn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Decrease</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expansion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maintenance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>One-Time Purchase</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Onboarding_Effectiveness__c</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moderate</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Ongoing_Usage__c</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moderate</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Opportunity_Type__c</picklist>
+        <values>
+            <fullName>Expansion Opportunity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MRR Decrease</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Logo Opportunity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reactivation Opportunity</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>PaymentTerms__c</picklist>
+        <values>
+            <fullName>Net 120</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Net 30</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Net 60</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Net 90</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason_for_Loss__c</picklist>
+        <values>
+            <fullName>Bankruptcy %2F Insolvency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Competition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lack of ROI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Merger %2F Acquisition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Need</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-payment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Poor Qualification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Price</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Timing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unclear</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SDR_Owner__c</picklist>
+        <values>
+            <fullName>--</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Anthony Legere</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Victoria Ly</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Stage_ZB__c</picklist>
+        <values>
+            <fullName>Commit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Interest Established</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paid Pilot</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pilot Execution</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pilot Feedback</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pilot Planning</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Existing Customer - Downgrade</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing Customer - Replacement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing Customer - Upgrade</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Customer</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Value_Perception__c</picklist>
+        <values>
+            <fullName>Most</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Some</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Win_Loss__c</picklist>
+        <values>
+            <fullName>Loss - Competitor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Loss - No Competitor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Win - Competitor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Win - No Competitor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

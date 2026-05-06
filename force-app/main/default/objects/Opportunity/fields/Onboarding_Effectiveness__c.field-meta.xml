@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Onboarding_Effectiveness__c</fullName>
+    <description>Account Velocity (Initial 120 Days):
+
+Low: Account failed to pass the Evaluation Stage within the first 120 days of the contract.
+Moderate: Account successfully reached the Adoption Stage within 120 days of the contract start date.
+High: Account successfully reached the Value Realization milestone within 120 days of the contract start date.</description>
+    <inlineHelpText>Select the achievement level within the first 120 days of the contract: 
+Low (Did not pass Evaluation), 
+Moderate (Reached Adoption), or 
+High (Reached Value Realization).</inlineHelpText>
+    <label>Onboarding Effectiveness</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Impact_Level</valueSetName>
+    </valueSet>
+</CustomField>

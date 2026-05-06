@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Helpful_no_SF</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>CORE.USERS.ALIAS</columns>
+    <columns>ZW_Account_Status__c</columns>
+    <columns>CRM_System__c</columns>
+    <columns>Edition__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ZW_Account_Status__c</field>
+        <operation>equals</operation>
+        <value>Customer</value>
+    </filters>
+    <filters>
+        <field>CRM_System__c</field>
+        <operation>notEqual</operation>
+        <value>Salesforce</value>
+    </filters>
+    <filters>
+        <field>Edition__c</field>
+        <operation>equals</operation>
+        <value>Helpful</value>
+    </filters>
+    <filters>
+        <field>CORE.USERS.ALIAS</field>
+        <operation>notContain</operation>
+        <value>ksaem</value>
+    </filters>
+    <label>Helpful no SF - Amani Intercom series</label>
+</ListView>

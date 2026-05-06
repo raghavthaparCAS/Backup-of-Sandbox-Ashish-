@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LB_MRR__c</fullName>
+    <description>Monthly recurring revenue of Labza associated with that account.</description>
+    <inlineHelpText>Monthly recurring revenue of Labza associated with that account.</inlineHelpText>
+    <label>Labza MRR</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>
