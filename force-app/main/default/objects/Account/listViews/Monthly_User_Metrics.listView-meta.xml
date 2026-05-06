@@ -7,7 +7,7 @@
     <columns>z_zymewire_organization_identifier__c</columns>
     <filterScope>Everything</filterScope>
     <filters>
-        <field>ZW_Account_Status__c</field>
+        <field>account_status__c</field>
         <operation>equals</operation>
         <value>Customer</value>
     </filters>

@@ -1,15 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>CSM_Touchpoints__c</fullName>
-    <description>CSM User Engagement Levels:
-
-Low: Inconsistent touchpoints; engagement is primarily limited to the onboarding phase.
-Moderate: No recurring meetings, but at least one personalized touchpoint is delivered per quarter.
-High: Established recurring meetings with the key champion and at least one personalized touchpoint per quarter.</description>
-    <inlineHelpText>Select the CSM engagement level: 
-Low (Inconsistent/Onboarding only), 
-Moderate (No recurring meetings; 1+ touchpoint/quarter), or 
-High (Recurring meetings with champion; 1+ touchpoint/quarter).</inlineHelpText>
+    <description>Volume of touchpoints with core users</description>
+    <inlineHelpText>Volume of touchpoints with core users</inlineHelpText>
     <label>CSM Touchpoints</label>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>
@@ -18,6 +11,23 @@ High (Recurring meetings with champion; 1+ touchpoint/quarter).</inlineHelpText>
     <type>Picklist</type>
     <valueSet>
         <restricted>true</restricted>
-        <valueSetName>Impact_Level</valueSetName>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Low</fullName>
+                <default>false</default>
+                <label>Low</label>
+            </value>
+            <value>
+                <fullName>Moderate</fullName>
+                <default>false</default>
+                <label>Moderate</label>
+            </value>
+            <value>
+                <fullName>High</fullName>
+                <default>false</default>
+                <label>High</label>
+            </value>
+        </valueSetDefinition>
     </valueSet>
 </CustomField>

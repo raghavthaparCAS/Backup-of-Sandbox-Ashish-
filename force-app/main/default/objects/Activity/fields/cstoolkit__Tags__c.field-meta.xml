@@ -33,6 +33,11 @@
                 <default>false</default>
                 <label>Contract discussion</label>
             </value>
+            <value>
+                <fullName>People Manager Meeting</fullName>
+                <default>false</default>
+                <label>People Manager Meeting</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
     <visibleLines>4</visibleLines>

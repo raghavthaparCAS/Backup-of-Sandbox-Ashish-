@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Seniority__c</fullName>
+    <inlineHelpText>- Executive: Accountable for developing and communicating the organization&apos;s advocacy strategy
+- Team Manager: Accountable for translating advocacy strategy into coordinated execution by aligning people, resources, and tactics to support the organization’s advocacy priorities.
+- Individual Contributor: Execute the strategy through PAG partnerships or market research</inlineHelpText>
+    <label>Seniority</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Executive/Manager</fullName>
+                <default>false</default>
+                <label>Executive/Manager</label>
+            </value>
+            <value>
+                <fullName>Individual Contributor</fullName>
+                <default>false</default>
+                <label>Individual Contributor</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>3</visibleLines>
+</CustomField>

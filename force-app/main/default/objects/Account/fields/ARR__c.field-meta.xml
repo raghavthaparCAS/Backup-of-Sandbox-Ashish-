@@ -3,7 +3,7 @@
     <fullName>ARR__c</fullName>
     <formula>MRR__c * 12</formula>
     <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
-    <label>Lumerate ARR</label>
+    <label>ARR</label>
     <precision>18</precision>
     <required>false</required>
     <scale>2</scale>

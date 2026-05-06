@@ -52,6 +52,16 @@ Hybrid: Farmer + Hunter</inlineHelpText>
                 <default>false</default>
                 <label>Executive</label>
             </value>
+            <value>
+                <fullName>DM</fullName>
+                <default>false</default>
+                <label>DM</label>
+            </value>
+            <value>
+                <fullName>People Manager</fullName>
+                <default>false</default>
+                <label>People Manager</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>

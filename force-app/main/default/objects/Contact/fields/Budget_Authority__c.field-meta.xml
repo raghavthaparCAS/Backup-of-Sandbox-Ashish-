@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Budget_Authority__c</fullName>
+    <inlineHelpText>- Own budget: contact that owns the budget for the advocacy function 
+- Budget Influencer: key contacts consulted to decide where budget should be allocated</inlineHelpText>
     <label>Budget Authority</label>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>
@@ -11,9 +13,9 @@
         <valueSetDefinition>
             <sorted>false</sorted>
             <value>
-                <fullName>Owns Budget</fullName>
+                <fullName>Budget Owner</fullName>
                 <default>false</default>
-                <label>Owns Budget</label>
+                <label>Budget Owner</label>
             </value>
             <value>
                 <fullName>Budget Influencer</fullName>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>For_Org_Charts</fullName>
+    <columns>FULL_NAME</columns>
+    <columns>CONTACT.EMAIL</columns>
+    <columns>CONTACT.TITLE</columns>
+    <columns>User_Type__c</columns>
+    <columns>CONTACT.REPORTS_TO.NAME</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>Still_active_at_company__c</columns>
+    <columns>Contact_Role__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ACCOUNT.NAME</field>
+        <operation>contains</operation>
+        <value>icon</value>
+    </filters>
+    <label>For Org Charts</label>
+</ListView>

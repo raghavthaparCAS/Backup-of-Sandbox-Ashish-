@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>License_holder_potential__c</fullName>
+    <inlineHelpText>Mark Yes if one of the following condition is met:
+Primary point of contact for PAGs 
+Primarily supports the advocacy team (i.e. responsible for mapping the PAG landscape in new disease areas, etc)
+Manages a team that are primary point of contacts for PAGs
+Accountable for the PAG engagement strategy at the corporate / affiliate level</inlineHelpText>
+    <label>License Holder Potential</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Yes</fullName>
+                <default>false</default>
+                <label>Yes</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

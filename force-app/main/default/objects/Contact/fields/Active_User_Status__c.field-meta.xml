@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Active_User_Status__c</fullName>
-    <inlineHelpText>Is this contact an active user?</inlineHelpText>
+    <inlineHelpText>Is this contact an active Zymewire user?</inlineHelpText>
     <label>Active User Status</label>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>

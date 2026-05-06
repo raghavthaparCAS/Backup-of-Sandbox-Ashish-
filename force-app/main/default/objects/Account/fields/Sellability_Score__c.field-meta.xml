@@ -5,7 +5,7 @@
 7-9 is Medium
 &lt;6 is Low</description>
     <externalId>false</externalId>
-    <formula>IF(ZP_ARR__c&lt; 2500000, 1, IF(ZP_ARR__c&lt;= 10000000, 2, 3)) + IF(Estimated_BD_Team_Size__c &lt; 1, 1, IF(Estimated_BD_Team_Size__c &lt;= 5, 2, 3)) + IF(NumberOfEmployees &lt; 10, 1, IF(NumberOfEmployees &lt;= 50, 2, 3)) + MedTech_Focus_Score__c</formula>
+    <formula>IF(AnnualRevenue &lt; 2500000, 1, IF(AnnualRevenue &lt;= 10000000, 2, 3)) + IF(Estimated_BD_Team_Size__c &lt; 1, 1, IF(Estimated_BD_Team_Size__c &lt;= 5, 2, 3)) + IF(NumberOfEmployees &lt; 10, 1, IF(NumberOfEmployees &lt;= 50, 2, 3)) + MedTech_Focus_Score__c</formula>
     <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
     <inlineHelpText>10-12 is High
 7-9 is Medium

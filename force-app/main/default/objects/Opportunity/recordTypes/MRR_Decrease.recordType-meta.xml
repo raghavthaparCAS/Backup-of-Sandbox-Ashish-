@@ -6,55 +6,6 @@
     <description>Used for decreases and churns.</description>
     <label>MRR Decrease</label>
     <picklistValues>
-        <picklist>BB_Commercial_Status__c</picklist>
-        <values>
-            <fullName>Add-on %2F Expansion</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>New Business</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Reactivation</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Renewal</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>BB_Opportunity_types__c</picklist>
-        <values>
-            <fullName>Consulting engagement</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Network addition</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Partnership</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Subscription</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>BB_Relationship_Type__c</picklist>
-        <values>
-            <fullName>Existing customer</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>New customer</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
         <picklist>CSM_Touchpoints__c</picklist>
         <values>
             <fullName>High</fullName>
@@ -163,7 +114,7 @@
         <picklist>Executive_Engagement__c</picklist>
         <values>
             <fullName>None</fullName>
-            <default>true</default>
+            <default>false</default>
         </values>
         <values>
             <fullName>Optimal</fullName>
@@ -182,25 +133,6 @@
         </values>
         <values>
             <fullName>Seat Expansion</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>ForBBNetworkAddition_Account_status__c</picklist>
-        <values>
-            <fullName>Data</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Free</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Sponsored</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Subscription</fullName>
             <default>false</default>
         </values>
     </picklistValues>
@@ -298,25 +230,6 @@
         </values>
     </picklistValues>
     <picklistValues>
-        <picklist>Loss_Reason__c</picklist>
-        <values>
-            <fullName>Budget</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Org Restructure</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Urgency</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Value</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
         <picklist>Lost_at_Stage_X_CS__c</picklist>
         <values>
             <fullName>1 - Needs Analysis</fullName>
@@ -347,7 +260,7 @@
         </values>
     </picklistValues>
     <picklistValues>
-        <picklist>Marketing_Influence__c</picklist>
+        <picklist>Marketing_Influence_Outbound_Only__c</picklist>
         <values>
             <fullName>High</fullName>
             <default>false</default>
@@ -364,14 +277,6 @@
     <picklistValues>
         <picklist>Objective__c</picklist>
         <values>
-            <fullName>Churn</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Decrease</fullName>
-            <default>false</default>
-        </values>
-        <values>
             <fullName>Expansion</fullName>
             <default>false</default>
         </values>
@@ -379,23 +284,19 @@
             <fullName>Maintenance</fullName>
             <default>false</default>
         </values>
-        <values>
-            <fullName>One-Time Purchase</fullName>
-            <default>false</default>
-        </values>
     </picklistValues>
     <picklistValues>
         <picklist>Onboarding_Effectiveness__c</picklist>
         <values>
-            <fullName>High</fullName>
+            <fullName>High effectiveness</fullName>
             <default>false</default>
         </values>
         <values>
-            <fullName>Low</fullName>
+            <fullName>Low effectiveness</fullName>
             <default>false</default>
         </values>
         <values>
-            <fullName>Moderate</fullName>
+            <fullName>Moderate effectiveness</fullName>
             <default>false</default>
         </values>
     </picklistValues>
@@ -411,25 +312,6 @@
         </values>
         <values>
             <fullName>Moderate</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>Opportunity_Type__c</picklist>
-        <values>
-            <fullName>Expansion Opportunity</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>MRR Decrease</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>New Logo Opportunity</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Reactivation Opportunity</fullName>
             <default>false</default>
         </values>
     </picklistValues>

@@ -43,6 +43,71 @@
                 <default>false</default>
                 <label>Commit</label>
             </value>
+            <value>
+                <fullName>Exploratory</fullName>
+                <default>false</default>
+                <label>Exploratory</label>
+            </value>
+            <value>
+                <fullName>Consideration</fullName>
+                <default>false</default>
+                <label>Consideration</label>
+            </value>
+            <value>
+                <fullName>Evaluation</fullName>
+                <default>false</default>
+                <label>Evaluation</label>
+            </value>
+            <value>
+                <fullName>Decision</fullName>
+                <default>false</default>
+                <label>Decision</label>
+            </value>
+            <value>
+                <fullName>Procurement</fullName>
+                <default>false</default>
+                <label>Procurement</label>
+            </value>
+            <value>
+                <fullName>Closed - Loss</fullName>
+                <default>false</default>
+                <label>Closed - Loss</label>
+            </value>
+            <value>
+                <fullName>Closed - Paid Pilot</fullName>
+                <default>false</default>
+                <label>Closed - Paid Pilot</label>
+            </value>
+            <value>
+                <fullName>Closed - Annual</fullName>
+                <default>false</default>
+                <label>Closed - Annual</label>
+            </value>
+            <value>
+                <fullName>Qualified</fullName>
+                <default>false</default>
+                <label>Qualified</label>
+            </value>
+            <value>
+                <fullName>Proposal</fullName>
+                <default>false</default>
+                <label>Proposal</label>
+            </value>
+            <value>
+                <fullName>Closed - Renewed</fullName>
+                <default>false</default>
+                <label>Closed - Renewed</label>
+            </value>
+            <value>
+                <fullName>Closed - Churn</fullName>
+                <default>false</default>
+                <label>Closed - Churn</label>
+            </value>
+            <value>
+                <fullName>Closed - Expanded</fullName>
+                <default>false</default>
+                <label>Closed - Expanded</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>

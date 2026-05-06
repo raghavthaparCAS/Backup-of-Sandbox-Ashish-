@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Customer_ZB</fullName>
-    <active>false</active>
+    <active>true</active>
     <label>Customer (ZB)</label>
     <picklistValues>
         <picklist>AccountSource</picklist>
@@ -59,6 +59,60 @@
         </values>
     </picklistValues>
     <picklistValues>
+        <picklist>AccountWorkingStatus__c</picklist>
+        <values>
+            <fullName>Converted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disqualified</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engaged</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marketing Qualified</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Meeting Booked</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Meeting Performed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not yet qualified</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>On Hold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trending</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Account_Stage__c</picklist>
+        <values>
+            <fullName>Stage 1</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Stage 2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stage 3</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
         <picklist>Account_Standing__c</picklist>
         <values>
             <fullName>--</fullName>
@@ -93,228 +147,21 @@
         </values>
     </picklistValues>
     <picklistValues>
-        <picklist>BB_Account_Stage__c</picklist>
+        <picklist>Advocacy_Team__c</picklist>
         <values>
-            <fullName>Stage 1</fullName>
+            <fullName>1%2B</fullName>
             <default>false</default>
         </values>
         <values>
-            <fullName>Stage 2</fullName>
+            <fullName>10%2B</fullName>
             <default>false</default>
         </values>
         <values>
-            <fullName>Stage 3</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>BB_Account_Status__c</picklist>
-        <values>
-            <fullName>Customer</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>BB_Biotech_Type__c</picklist>
-        <values>
-            <fullName>Biomanufacturing%2C</fullName>
+            <fullName>3%2B</fullName>
             <default>false</default>
         </values>
         <values>
-            <fullName>Diagnostics</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Digital Health</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Life Science Tools</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Medtech</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Other</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>SynBio</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>TechBio</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>BB_Contract_Term_Mos__c</picklist>
-        <values>
-            <fullName>0</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>1</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>12</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>24</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>36</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>48</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>60</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>BB_Customer_group__c</picklist>
-        <values>
-            <fullName>Biotech companies - other</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Biotech companies - therapeutics</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Consultants</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Ecosystem support organizations</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Investor</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Other</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Service providers %28CDMO%2C CRO%29</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>BB_Is_a_Zymewire_Customer__c</picklist>
-        <values>
-            <fullName>No</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Yes</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>BB_Market_Segments__c</picklist>
-        <values>
-            <fullName>Biotech - Other</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Biotech - Therapeutics</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Ecosystem Support Organization</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Incubator</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Investor</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Service Provider</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>BB_Risk_Assessment__c</picklist>
-        <values>
-            <fullName>High</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Low</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Medium</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>BB_Service_Type__c</picklist>
-        <values>
-            <fullName>CDMO</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>CMO</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>CRO</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>CTO %2F Analytical</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Consultancy</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Other</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>BB_Type__c</picklist>
-        <values>
-            <fullName>Competitor</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Customer</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Former Customer</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Partner</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Prospect</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Vendor</fullName>
+            <fullName>50%2B</fullName>
             <default>false</default>
         </values>
     </picklistValues>
@@ -615,6 +462,45 @@
         </values>
     </picklistValues>
     <picklistValues>
+        <picklist>Geographic_Scope__c</picklist>
+        <values>
+            <fullName>Asia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canada</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Europe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Global</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Middle East</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>North America</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oceana</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South America</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>United States</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
         <picklist>HQ_Region__c</picklist>
         <values>
             <fullName>Africa</fullName>
@@ -781,166 +667,29 @@
         </values>
     </picklistValues>
     <picklistValues>
-        <picklist>LB_Account_Status__c</picklist>
+        <picklist>Market_Segment_ZB__c</picklist>
         <values>
-            <fullName>Customer</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>LB_Contract_Term_Mos__c</picklist>
-        <values>
-            <fullName>0</fullName>
+            <fullName>Agency</fullName>
             <default>false</default>
         </values>
         <values>
-            <fullName>1</fullName>
+            <fullName>Clinical Biotech</fullName>
             <default>false</default>
         </values>
         <values>
-            <fullName>12</fullName>
+            <fullName>Clinical Medtech</fullName>
             <default>false</default>
         </values>
         <values>
-            <fullName>24</fullName>
+            <fullName>Clinical Vendor</fullName>
             <default>false</default>
         </values>
         <values>
-            <fullName>36</fullName>
+            <fullName>Commercial Medtech</fullName>
             <default>false</default>
         </values>
         <values>
-            <fullName>48</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>60</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>LB_Customer_Group__c</picklist>
-        <values>
-            <fullName>CROs</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Common CapEx Providers</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Common OpEx Providers</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Lab Service Providers</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Multi-Segment</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Niche CapEx Providers</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Niche OpEx Providers</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>LB_Edition__c</picklist>
-        <values>
-            <fullName>NA</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>LB_Front_Handling__c</picklist>
-        <values>
-            <fullName>Assign to CSM</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Assign to support</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>LB_Market_Segment__c</picklist>
-        <values>
-            <fullName>Academia and research institutes</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>CMO%2FCDMO</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Clinical Testing</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Commercial Biotech</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Discovery%2FPreclinical Biotech</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Forensic and Analytical</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>LB_Risk_Assessment__c</picklist>
-        <values>
-            <fullName>High</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Low</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Medium</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>Labza_Competitor_Analysis__c</picklist>
-        <values>
-            <fullName>AcademicLabs%2Ecom</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Apollo</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>BioIntelli</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Lead Gen%2FMarketing Agencies</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Monocl</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>SciLeads</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Scientist%2Ecom</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>ZoomInfo</fullName>
+            <fullName>Commercial Pharma</fullName>
             <default>false</default>
         </values>
     </picklistValues>
@@ -1008,17 +757,6 @@
             <fullName>--</fullName>
             <default>true</default>
         </values>
-        <values>
-            <fullName>No</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Yes</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>Open_to_Receiving_Dealflow__c</picklist>
         <values>
             <fullName>No</fullName>
             <default>false</default>
@@ -1259,6 +997,36 @@
         </values>
     </picklistValues>
     <picklistValues>
+        <picklist>Support_Level_ZB__c</picklist>
+        <values>
+            <fullName>High-Touch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low-Touch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moderate-Touch</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Tier_ZB__c</picklist>
+        <values>
+            <fullName>Tier 1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tier 2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tier 3</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
         <picklist>Type</picklist>
         <values>
             <fullName>Analyst</fullName>
@@ -1356,274 +1124,6 @@
         </values>
     </picklistValues>
     <picklistValues>
-        <picklist>ZB_Account_Stage__c</picklist>
-        <values>
-            <fullName>Stage 1 - 0-90 Days %28Onboarding%29</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Stage 2 - 91-180 Days %28Growth%29</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Stage 3 - 180%2B Days %28Established%29</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>ZB_Account_Status__c</picklist>
-        <values>
-            <fullName>Customer</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Former Customer</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Prospect</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>ZB_Contract_Term_Mos__c</picklist>
-        <values>
-            <fullName>0</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>1</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>12</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>24</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>36</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>48</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>60</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>ZB_Market_Segment__c</picklist>
-        <values>
-            <fullName>Agency</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Clinical Biotech</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Clinical Medtech</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Clinical Vendor</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Commercial Medtech</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Commercial Pharma</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>ZB_Tier__c</picklist>
-        <values>
-            <fullName>Tier 1</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Tier 2</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Tier 3</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>ZP_Account_Stage__c</picklist>
-        <values>
-            <fullName>Stage 1</fullName>
-            <default>true</default>
-        </values>
-        <values>
-            <fullName>Stage 2</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Stage 3</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>ZP_Account_Status__c</picklist>
-        <values>
-            <fullName>Customer</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Former Customer</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Prospect</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>ZP_Contract_Term__c</picklist>
-        <values>
-            <fullName>0</fullName>
-            <default>true</default>
-        </values>
-        <values>
-            <fullName>1</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>12</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>24</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>36</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>48</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>60</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>ZP_Edition__c</picklist>
-        <values>
-            <fullName>Bolt</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Enriched</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Enriched %2B Zoudini Lite</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Pro</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Pro %2B Zoudini</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Pro %2B Zoudini Lite</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>ZP_Risk_Assesment__c</picklist>
-        <values>
-            <fullName>High</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Low</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Medium</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>ZW_Account_Stage__c</picklist>
-        <values>
-            <fullName>Converted</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Disqualified</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Engaged</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Marketing Qualified</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Meeting Booked</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Meeting Performed</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Not yet qualified</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>On Hold</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Trending</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>ZW_Account_Status__c</picklist>
-        <values>
-            <fullName>Customer</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Former Customer</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>N%2FA</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Prospect</fullName>
-            <default>true</default>
-        </values>
-        <values>
-            <fullName>Working</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
         <picklist>ZW_Front_Handling__c</picklist>
         <values>
             <fullName>assign_to_csm_front</fullName>
@@ -1654,6 +1154,29 @@
         </values>
         <values>
             <fullName>Zymewire is their new best friend</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>account_status__c</picklist>
+        <values>
+            <fullName>Customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Former Customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prospect</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Working</fullName>
             <default>false</default>
         </values>
     </picklistValues>

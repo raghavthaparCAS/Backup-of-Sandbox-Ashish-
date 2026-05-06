@@ -60,6 +60,36 @@
         <default>false</default>
         <label>Rejected standard pricing</label>
     </customValue>
+    <customValue>
+        <fullName>Urgency</fullName>
+        <default>false</default>
+        <label>Urgency</label>
+    </customValue>
+    <customValue>
+        <fullName>Org Restructure</fullName>
+        <default>false</default>
+        <label>Org Restructure</label>
+    </customValue>
+    <customValue>
+        <fullName>Value</fullName>
+        <default>false</default>
+        <label>Value</label>
+    </customValue>
+    <customValue>
+        <fullName>Budget</fullName>
+        <default>false</default>
+        <label>Budget</label>
+    </customValue>
+    <customValue>
+        <fullName>Deprioritized</fullName>
+        <default>false</default>
+        <label>Deprioritized</label>
+    </customValue>
+    <customValue>
+        <fullName>Lack Budget</fullName>
+        <default>false</default>
+        <label>Lack Budget</label>
+    </customValue>
     <description>Main reason your believed the prospect didn&apos;t want to buy</description>
     <masterLabel>Reason for Loss</masterLabel>
     <sorted>false</sorted>
