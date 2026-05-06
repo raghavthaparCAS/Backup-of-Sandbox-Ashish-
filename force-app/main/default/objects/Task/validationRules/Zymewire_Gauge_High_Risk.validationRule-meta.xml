@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Zymewire_Gauge_High_Risk</fullName>
+    <active>true</active>
+    <errorConditionFormula>ISPICKVAL(cstoolkit__Sentiment__c, &apos;High Risk&apos;)&amp;&amp;ISBLANK(Description)</errorConditionFormula>
+    <errorMessage>Add description.</errorMessage>
+</ValidationRule>

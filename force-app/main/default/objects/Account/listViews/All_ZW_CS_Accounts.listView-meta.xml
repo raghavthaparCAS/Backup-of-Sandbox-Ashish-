@@ -3,7 +3,7 @@
     <fullName>All_ZW_CS_Accounts</fullName>
     <columns>ACCOUNT.NAME</columns>
     <columns>ACCOUNT.URL</columns>
-    <columns>ZW_Account_Status__c</columns>
+    <columns>account_status__c</columns>
     <columns>CORE.USERS.FIRST_NAME</columns>
     <columns>Edition__c</columns>
     <columns>CSM__c</columns>
@@ -13,14 +13,14 @@
     <columns>Contract_Term_Mos__c</columns>
     <filterScope>Everything</filterScope>
     <filters>
-        <field>ZW_Account_Status__c</field>
+        <field>account_status__c</field>
         <operation>equals</operation>
         <value>Working,Customer</value>
     </filters>
     <filters>
         <field>CORE.USERS.FIRST_NAME</field>
         <operation>contains</operation>
-        <value>melanie,emily,amani,simone,jason,danny,ping,aliya,payton</value>
+        <value>melanie,emily,amani,simone,ping,aliya,payton,bruna,lex,danny</value>
     </filters>
     <label>All ZW CS Accounts</label>
 </ListView>

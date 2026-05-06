@@ -8,10 +8,7 @@
     <columns>Still_active_at_company__c</columns>
     <columns>CONTACT.REPORTS_TO.NAME</columns>
     <columns>User_Type__c</columns>
-    <columns>dfOC__Status__c</columns>
     <columns>Active_User_Status__c</columns>
-    <columns>dfOC__PowerMeter__c</columns>
-    <columns>dfOC__Level__c</columns>
     <filterScope>Everything</filterScope>
     <filters>
         <field>ACCOUNT.NAME</field>

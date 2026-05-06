@@ -2,7 +2,7 @@
 <ListView xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Accounts_Marketing_View</fullName>
     <columns>ACCOUNT.NAME</columns>
-    <columns>ZW_Account_Status__c</columns>
+    <columns>account_status__c</columns>
     <columns>CORE.USERS.ALIAS</columns>
     <columns>Addressable_Account__c</columns>
     <columns>Vertical__c</columns>

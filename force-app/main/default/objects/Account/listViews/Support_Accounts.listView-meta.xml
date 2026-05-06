@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Support_Accounts</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>Contract_Term_Mos__c</columns>
+    <columns>Edition__c</columns>
+    <filterScope>Mine</filterScope>
+    <label>Support Accounts</label>
+</ListView>

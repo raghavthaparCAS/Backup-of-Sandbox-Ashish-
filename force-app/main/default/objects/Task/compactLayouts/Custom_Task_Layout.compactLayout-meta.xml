@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Custom_Task_Layout</fullName>
+    <fields>Subject</fields>
+    <fields>WhoId</fields>
+    <fields>Type</fields>
+    <fields>WhatId</fields>
+    <fields>ActivityDate</fields>
+    <label>Custom Task Layout</label>
+</CompactLayout>

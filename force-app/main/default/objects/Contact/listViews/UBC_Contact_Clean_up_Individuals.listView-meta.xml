@@ -7,7 +7,6 @@
     <columns>CONTACT.TITLE</columns>
     <columns>Contact_Role__c</columns>
     <columns>CONTACT.REPORTS_TO.NAME</columns>
-    <columns>dfOC__Status__c</columns>
     <columns>User_Type__c</columns>
     <filterScope>Everything</filterScope>
     <filters>

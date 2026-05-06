@@ -1,12 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Executive_Engagement__c</fullName>
-    <description>Level of engagement with decision-makers</description>
-    <inlineHelpText>Level of engagement with decision-makers -
-
-None: No direct meetings or contact with the primary decision-maker.
-Some: Ad-hoc interactions only; no recurring meetings or consistent written communication.
-Optimal: High-level alignment with recurring meetings involving key leadership.</inlineHelpText>
     <label>Executive Engagement</label>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>
@@ -19,7 +13,7 @@ Optimal: High-level alignment with recurring meetings involving key leadership.<
             <sorted>false</sorted>
             <value>
                 <fullName>None</fullName>
-                <default>true</default>
+                <default>false</default>
                 <label>None</label>
             </value>
             <value>

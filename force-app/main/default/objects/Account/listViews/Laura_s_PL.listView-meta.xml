@@ -3,7 +3,7 @@
     <fullName>Laura_s_PL</fullName>
     <columns>ACCOUNT.NAME</columns>
     <columns>ACCOUNT.LAST_ACTIVITY</columns>
-    <columns>ZW_Account_Status__c</columns>
+    <columns>account_status__c</columns>
     <columns>Segmentation__c</columns>
     <columns>Market_Segment__c</columns>
     <columns>Employee_Count__c</columns>

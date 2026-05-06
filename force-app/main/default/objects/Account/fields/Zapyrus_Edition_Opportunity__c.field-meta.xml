@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Zapyrus_Edition_Opportunity__c</fullName>
-    <description>For:-Zapyrus 
-Automatically determines the recommended Zapyrus product edition for an opportunity based on the estimated Business Development (BD) team size associated with the account. The field dynamically categorizes accounts into predefined editions to support pricing alignment and sales positioning.</description>
     <externalId>false</externalId>
     <formula>IF(Estimated_BD_Team_Size__c &lt; 3, &quot;Bolt&quot;,
     IF(Estimated_BD_Team_Size__c &lt;= 10, &quot;Enriched&quot;,
@@ -10,7 +8,7 @@ Automatically determines the recommended Zapyrus product edition for an opportun
     )
 )</formula>
     <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
-    <label>Edition Opportunity</label>
+    <label>Zapyrus Edition Opportunity</label>
     <required>false</required>
     <trackHistory>false</trackHistory>
     <type>Text</type>

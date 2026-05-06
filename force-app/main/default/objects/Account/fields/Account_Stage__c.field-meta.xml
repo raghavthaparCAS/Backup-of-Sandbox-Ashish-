@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Stage__c</fullName>
+    <description>The stage in the account lifecycle from when an account is first onboarded and capture a 12 month cycle.
+Stage 1 = the first 90 days
+Stage 2 = between 90 days and 180 days
+Stage 3 = greater than 180 days</description>
+    <inlineHelpText>The stage in the account lifecycle from when an account is first onboarded and capture a 12 month cycle.
+Stage 1 = the first 90 days
+Stage 2 = between 90 days and 180 days
+Stage 3 = greater than 180 days</inlineHelpText>
+    <label>Account Stage</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Stage 1</fullName>
+                <default>true</default>
+                <label>Stage 1</label>
+            </value>
+            <value>
+                <fullName>Stage 2</fullName>
+                <default>false</default>
+                <label>Stage 2</label>
+            </value>
+            <value>
+                <fullName>Stage 3</fullName>
+                <default>false</default>
+                <label>Stage 3</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

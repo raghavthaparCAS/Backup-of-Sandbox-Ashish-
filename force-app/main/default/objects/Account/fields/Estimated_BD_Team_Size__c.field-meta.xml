@@ -3,7 +3,7 @@
     <fullName>Estimated_BD_Team_Size__c</fullName>
     <description>How many members of the sales / BD team does this company have?</description>
     <externalId>false</externalId>
-    <label>Commercial Team Size</label>
+    <label>Estimated BD Team Size</label>
     <precision>18</precision>
     <required>false</required>
     <scale>0</scale>

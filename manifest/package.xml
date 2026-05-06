@@ -7,6 +7,8 @@
         <members>Lead</members>
         <members>User</members>
         <members>Activity</members>
+        <members>Event</members>
+        <members>Task</members>
         <name>CustomObject</name>
     </types>
     <types>
@@ -19,11 +21,21 @@
         <name>CustomField</name>
     </types>
     <types>
+        <members>Account.*</members>
         <members>Opportunity.*</members>
+        <members>Contact.*</members>
+        <members>Lead.*</members>
+        <members>User.*</members>
+        <members>Activity.*</members>
         <name>RecordType</name>
     </types>
     <types>
+        <members>Account.*</members>
+        <members>Opportunity.*</members>
+        <members>Contact.*</members>
+        <members>Lead.*</members>
         <members>User.*</members>
+        <members>Activity.*</members>
         <name>ValidationRule</name>
     </types>
     <types>
@@ -36,7 +48,12 @@
         <name>Layout</name>
     </types>
     <types>
+        <members>Account.*</members>
         <members>Opportunity.*</members>
+        <members>Contact.*</members>
+        <members>Lead.*</members>
+        <members>User.*</members>
+        <members>Activity.*</members>
         <name>BusinessProcess</name>
     </types>
     <types>
@@ -56,35 +73,6 @@
         <name>FlexiPage</name>
     </types>
     <types>
-        <members>AccountTeamsController</members>
-        <members>AccountTeamsControllerTestClass</members>
-        <members>ActivityController</members>
-        <members>TestActivity</members>
-        <name>ApexClass</name>
-    </types>
-    <types>
-        <members>accountTeams</members>
-        <members>accountTeamsEditModal</members>
-        <members>addAccountTeamMemberModal</members>
-        <members>allAccountTeamMembersModal</members>
-        <members>brandActivityItem</members>
-        <members>brandActivityManager</members>
-        <members>brandActivityModal</members>
-        <members>brandActivityTimeline</members>
-        <members>brandPresence</members>
-        <members>confirmationModal</members>
-        <name>LightningComponentBundle</name>
-    </types>
-    <types>
-        <members>Brand_population</members>
-        <members>Revenue</members>
-        <members>Set_Activity_Brand_Event</members>
-        <members>Update_Account_Details</members>
-        <members>Update_Account_Owner</members>
-        <members>Update_Brand_Account_Owner</members>
-        <name>Flow</name>
-    </types>
-    <types>
         <members>*</members>
         <name>GlobalValueSet</name>
     </types>
@@ -92,21 +80,5 @@
         <members>OpportunityStage</members>
         <name>StandardValueSet</name>
     </types>
-    <types>
-        <members>*</members>
-        <name>PermissionSet</name>
-    </types>
-    <types>
-        <members>*</members>
-        <name>PermissionSetGroup</name>
-    </types>
-    <types>
-        <members>Customer Acquisition Manager</members>
-        <members>Customer Acquisition Representative</members>
-        <members>Customer Success Manager</members>
-        <members>Customer Success Representative</members>
-        <name>Profile</name>
-    </types>
-    
     <version>62.0</version>
 </Package>

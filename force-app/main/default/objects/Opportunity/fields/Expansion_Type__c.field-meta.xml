@@ -26,11 +26,6 @@
                 <default>false</default>
                 <label>Adjustment to Updated Pricing</label>
             </value>
-            <value>
-                <fullName>Price Increase</fullName>
-                <default>false</default>
-                <label>Price Increase</label>
-            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>

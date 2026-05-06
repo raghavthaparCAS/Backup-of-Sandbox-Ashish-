@@ -67,6 +67,16 @@
                 <default>false</default>
                 <label>Pro</label>
             </value>
+            <value>
+                <fullName>Clinwire</fullName>
+                <default>false</default>
+                <label>Clinwire</label>
+            </value>
+            <value>
+                <fullName>Zoudini Lite</fullName>
+                <default>false</default>
+                <label>Zoudini Lite</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>

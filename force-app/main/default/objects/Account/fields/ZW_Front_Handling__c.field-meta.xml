@@ -3,7 +3,7 @@
     <fullName>ZW_Front_Handling__c</fullName>
     <businessStatus>Active</businessStatus>
     <inlineHelpText>For Zymewire accounts, select how Front should handle inbound messages from this account.</inlineHelpText>
-    <label>Front Handling</label>
+    <label>Front Handling (Zymewire)</label>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>
     <trackHistory>false</trackHistory>

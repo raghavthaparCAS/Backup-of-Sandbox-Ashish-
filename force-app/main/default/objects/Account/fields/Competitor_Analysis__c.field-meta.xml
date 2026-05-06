@@ -156,6 +156,11 @@
                 <default>false</default>
                 <label>BiomedTracker (informa)</label>
             </value>
+            <value>
+                <fullName>Clay</fullName>
+                <default>false</default>
+                <label>Clay</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
     <visibleLines>4</visibleLines>

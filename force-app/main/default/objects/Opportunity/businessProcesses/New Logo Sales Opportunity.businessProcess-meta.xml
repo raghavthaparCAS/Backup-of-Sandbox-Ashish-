@@ -4,7 +4,23 @@
     <description>Opportunities from non-customer companies (New Logo)</description>
     <isActive>true</isActive>
     <values>
+        <fullName>%28expd%29 9- Implementation</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>%28expd%29 Speculative</fullName>
+        <default>false</default>
+    </values>
+    <values>
         <fullName>%28needs stage assigned%29</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>%28new%29 11-Invoice Sent</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>%28new%29-10-Implementation Plan</fullName>
         <default>false</default>
     </values>
     <values>

@@ -6,20 +6,10 @@
     <columns>ACCOUNT.LAST_ACTIVITY</columns>
     <columns>MRR__c</columns>
     <columns>Paid_User_Licenses__c</columns>
-    <columns>ZW_Account_Status__c</columns>
+    <columns>account_status__c</columns>
     <columns>Contract_End_Date__c</columns>
     <columns>Edition__c</columns>
     <columns>CRM_System__c</columns>
     <filterScope>Everything</filterScope>
-    <filters>
-        <field>ZW_Account_Status__c</field>
-        <operation>equals</operation>
-        <value>Customer</value>
-    </filters>
-    <filters>
-        <field>CORE.USERS.FIRST_NAME</field>
-        <operation>notContain</operation>
-        <value>Elle</value>
-    </filters>
     <label>All Accounts</label>
 </ListView>

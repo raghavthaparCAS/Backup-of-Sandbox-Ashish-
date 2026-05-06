@@ -1,12 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Objective__c</fullName>
-    <description>What outcome are you expecting for this contract renewal?</description>
-    <inlineHelpText>Decrease: Any reduction in contract MRR.
-Churn: Complete discontinuation of services.
-Maintenance: Renewal at the current spend level (no change).
-Expansion: Increase in spend during renewal. (Must be within 6 months of renewal; otherwise, log as a mid-term contract opportunity)
-One-Time Purchase: A mid-contract add-on that does not increase MRR at the time of renewal.</inlineHelpText>
     <label>Objective</label>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>
@@ -18,16 +12,6 @@ One-Time Purchase: A mid-contract add-on that does not increase MRR at the time 
         <valueSetDefinition>
             <sorted>false</sorted>
             <value>
-                <fullName>Churn</fullName>
-                <default>false</default>
-                <label>Churn</label>
-            </value>
-            <value>
-                <fullName>Decrease</fullName>
-                <default>false</default>
-                <label>Decrease</label>
-            </value>
-            <value>
                 <fullName>Maintenance</fullName>
                 <default>false</default>
                 <label>Maintenance</label>
@@ -36,11 +20,6 @@ One-Time Purchase: A mid-contract add-on that does not increase MRR at the time 
                 <fullName>Expansion</fullName>
                 <default>false</default>
                 <label>Expansion</label>
-            </value>
-            <value>
-                <fullName>One-Time Purchase</fullName>
-                <default>false</default>
-                <label>One-Time Purchase</label>
             </value>
         </valueSetDefinition>
     </valueSet>

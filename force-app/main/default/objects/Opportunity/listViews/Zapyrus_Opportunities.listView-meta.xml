@@ -13,11 +13,6 @@
     <filters>
         <field>CORE.USERS.FIRST_NAME</field>
         <operation>contains</operation>
-        <value>Shawna</value>
-    </filters>
-    <filters>
-        <field>CORE.USERS.FIRST_NAME</field>
-        <operation>contains</operation>
         <value>Kevin</value>
     </filters>
     <filters>
@@ -29,6 +24,11 @@
         <field>CORE.USERS.FIRST_NAME</field>
         <operation>contains</operation>
         <value>Sophia</value>
+    </filters>
+    <filters>
+        <field>CORE.USERS.FIRST_NAME</field>
+        <operation>contains</operation>
+        <value>Ossei</value>
     </filters>
     <label>Zapyrus Opportunities</label>
 </ListView>

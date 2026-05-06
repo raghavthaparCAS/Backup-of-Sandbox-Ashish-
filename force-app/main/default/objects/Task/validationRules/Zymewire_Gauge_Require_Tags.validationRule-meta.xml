@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Zymewire_Gauge_Require_Tags</fullName>
+    <active>true</active>
+    <errorConditionFormula>NOT(ISPICKVAL(cstoolkit__Sentiment__c, &apos;&apos;)) &amp;&amp; ISBLANK(cstoolkit__Tags__c)</errorConditionFormula>
+    <errorMessage>Add tags.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Department_ZB__c</fullName>
+    <inlineHelpText>See slab post &quot;User-Manual - A Guide To Zebricks CRM&quot; for guidance on how to assign the department . A value in this field is mandatory for any contacts that have an assigned advocacy / patient engagement Role Type.</inlineHelpText>
+    <label>Department</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Business_Unit_ZB</valueSetName>
+    </valueSet>
+</CustomField>

@@ -40,6 +40,16 @@
                 <default>false</default>
                 <label>Agency</label>
             </value>
+            <value>
+                <fullName>Patient Advocate</fullName>
+                <default>false</default>
+                <label>Patient Advocate</label>
+            </value>
+            <value>
+                <fullName>Patient Advocacy Group</fullName>
+                <default>false</default>
+                <label>Patient Advocacy Group</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>

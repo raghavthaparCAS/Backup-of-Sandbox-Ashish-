@@ -1,14 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Value_Perception__c</fullName>
-    <description>Documentation of Account Impact:
-None: No formal feedback has been received regarding the value or ROI of the platform.
-Some: Positive perception exists with the primary Champion, but the majority of the team considers Zebricks a “nice to have.”
-Most: Positive perception is shared by the majority of users, and specific success stories or impact metrics have been formally documented.</description>
-    <inlineHelpText>Select the level of documented impact: 
-None (no formal feedback), 
-Some (Champion is positive; team is neutral), or 
-Most (Majority of users are positive with documented wins).</inlineHelpText>
+    <description>How broadly did we document Zebricks impact across the Account?</description>
+    <inlineHelpText>How broadly did we document Zebricks impact across the Account?</inlineHelpText>
     <label>Value Perception</label>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>

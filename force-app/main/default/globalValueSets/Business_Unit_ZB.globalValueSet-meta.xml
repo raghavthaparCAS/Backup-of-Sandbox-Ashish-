@@ -1,14 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
     <customValue>
-        <fullName>Marketing</fullName>
+        <fullName>Patient Affairs</fullName>
         <default>false</default>
-        <label>Marketing</label>
-    </customValue>
-    <customValue>
-        <fullName>Sales</fullName>
-        <default>false</default>
-        <label>Sales</label>
+        <label>Patient Affairs</label>
     </customValue>
     <customValue>
         <fullName>Public Affairs</fullName>
@@ -16,19 +11,14 @@
         <label>Public Affairs</label>
     </customValue>
     <customValue>
-        <fullName>Communication</fullName>
+        <fullName>External Affairs</fullName>
         <default>false</default>
-        <label>Communication</label>
+        <label>External Affairs</label>
     </customValue>
     <customValue>
-        <fullName>Regulatory</fullName>
+        <fullName>Corporate Affairs</fullName>
         <default>false</default>
-        <label>Regulatory</label>
-    </customValue>
-    <customValue>
-        <fullName>Market Access</fullName>
-        <default>false</default>
-        <label>Market Access</label>
+        <label>Corporate Affairs</label>
     </customValue>
     <customValue>
         <fullName>Medical Affairs</fullName>
@@ -41,14 +31,9 @@
         <label>R&amp;D</label>
     </customValue>
     <customValue>
-        <fullName>Advocacy</fullName>
+        <fullName>Marketing / Commercial</fullName>
         <default>false</default>
-        <label>Advocacy Alliance</label>
-    </customValue>
-    <customValue>
-        <fullName>Patient Engagement</fullName>
-        <default>false</default>
-        <label>Patient Engagement</label>
+        <label>Marketing / Commercial</label>
     </customValue>
     <masterLabel>Business Unit</masterLabel>
     <sorted>false</sorted>

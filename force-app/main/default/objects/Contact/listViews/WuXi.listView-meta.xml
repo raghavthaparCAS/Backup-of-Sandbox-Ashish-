@@ -6,7 +6,6 @@
     <columns>CONTACT.EMAIL</columns>
     <columns>Still_active_at_company__c</columns>
     <columns>User_Type__c</columns>
-    <columns>dfOC__LeftTheOrg__c</columns>
     <columns>CORE.USERS.ALIAS</columns>
     <filterScope>Everything</filterScope>
     <filters>

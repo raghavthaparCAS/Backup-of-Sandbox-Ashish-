@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Working_Lead__c</fullName>
-    <description>Is this lead currently being contacted by the team</description>
-    <inlineHelpText>Is this lead currently being contacted by the team</inlineHelpText>
+    <description>Is this lead currently being contacted by the Zymewire team?</description>
+    <inlineHelpText>Is this lead currently being contacted by the Zymewire team?</inlineHelpText>
     <label>Working Lead</label>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>

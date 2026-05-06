@@ -3,7 +3,7 @@
     <fullName>MRR__c</fullName>
     <description>MRR value of this client&apos;s contract.</description>
     <inlineHelpText>MRR value of this client&apos;s contract.</inlineHelpText>
-    <label>Lumerate MRR</label>
+    <label>MRR</label>
     <precision>9</precision>
     <required>false</required>
     <scale>2</scale>
